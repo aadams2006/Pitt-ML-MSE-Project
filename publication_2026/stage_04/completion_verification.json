@@ -1,0 +1,11 @@
+{
+  "preserved_preexisting_files": 1685,
+  "intentional_changes": [
+    "publication_2026/STATUS.md"
+  ],
+  "tests_passed": 44,
+  "new_neural_fits": 112,
+  "report_artifacts_verified": true,
+  "source_snapshot_verified": true,
+  "commit_status": "uncommitted; Git metadata is read-only in active profile"
+}

@@ -1,0 +1,20 @@
+{
+  "source": "publication_2026/report_stage4.py",
+  "source_sha256": "2a1e69de696421986908519cc525d1ed0571f06d69263867ad696fbf90a7f363",
+  "run": "publication_2026/runs/20261128T153433Z_AB_stage04_neural",
+  "artifacts": {
+    "REPORT.md": "c9484fe2e90477abc33fe1215f7ae637587279b5319bcca383a63f545b9bf56f",
+    "candidate_deployment_configs.json": "67257fc25270bb34fdd5057d025abe0d410cba9ae94bec006e38dcfbe3f34ce3",
+    "physics_ablation_table.csv": "5de2bd69234f47c75a1b0d4a5a3ca0356e738f8a921db0a805731ef843f3627b",
+    "paired_physics_ablations.csv": "a81dd0dfbe4b44d4a1e425ca6a66a09c50d3041e7059d30fcf4d721983cf756b",
+    "output_validity.csv": "df982857a046158499d4158b30923492d9ea6c1eff97bbd3fa0594cc1c97d959",
+    "comparison_metrics.csv": "3543bdb252dba876fc4406302d0e858a3d4fef96393f1f924d22c24e99b19fe8",
+    "seed_summary.csv": "76dddfc3f4f0b0f0a4b5b2a5988fc0902e5691fcadc72d8edd60c6b4572a4b95",
+    "selected_weights.csv": "729a9b23b0814577bbd81c44863d40bb1ae394278841f06dbc271db329ca20ed",
+    "loss_diagnostics.csv": "5150c9875e4611147ee46f908fc3a37500d0c79736c90938e4b1a2dcaf89a405",
+    "figures/neural_ablations.pdf": "f8b3ecfb7aaebdbbe4ad34cbaf97de239ad8b9fc2d47fdda0dce1aba99ce8125",
+    "figures/neural_ablations.png": "b83fe4afb9842766afdfef3761307bce46ca5bb408bffc6a912610c03c3563fa",
+    "figures/supported_sweeps.pdf": "0c3aa96ce1b13c9627eaafa386753da4ca823a29aad17dea6be0386ef87db8ac",
+    "figures/supported_sweeps.png": "48275c62a468474a12cf77931acff71fd0392dee63e401271f8a6a3bccd2bc61"
+  }
+}

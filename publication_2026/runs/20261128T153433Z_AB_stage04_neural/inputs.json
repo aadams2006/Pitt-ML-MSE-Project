@@ -1,0 +1,9 @@
+{
+  "publication_2026/runs/20261127T154337Z_AB_stage02_regenerated/measured_snapshot.csv": "a91c8e26df125d6f0d7a50f4c84838e3408a61b591cd1bab0dd4ef0db063c6a2",
+  "publication_2026/runs/20261127T154337Z_AB_stage02_regenerated/splits.csv": "3491c157c622b318f95916e495e7709aa8e0599469f0383fd41054815138f943",
+  "publication_2026/runs/20261127T154337Z_AB_stage02_regenerated/predictions.csv": "ad0d73e6471d9d479a195e69a6168705b0e21aa5ae85ac3064fc7ce28303d51c",
+  "PINN/campaigns/20261111T134229Z_measured_followup/plan.json": "612dd098c8d8d344d520954870f59dacfa0a4fac4b13629199cce99e35977e39",
+  "PINN/core.py": "b6a2eb41c8955b480cd95f5fa0ceb048ded49b1251cce66f18cd2d5574705f59",
+  "PINN/physics.py": "6618a0eeeba29ad03f3439242b8375518359fa51c4b4fa795d7230f57cb91ae1",
+  "publication_2026/stage_04/search_space.json": "2464123bd5f43ae04383dd155f0926db18d527c70b874abe066f796b5ece40cd"
+}

@@ -1,0 +1,72 @@
+{
+  "hidden": [
+    16,
+    16
+  ],
+  "activation": "tanh",
+  "epochs": 1500,
+  "patience": 150,
+  "learning_rate": 0.001,
+  "weight_decay": 0.0001,
+  "gradient_clip": 10.0,
+  "curvature_weights": [
+    0.0,
+    0.0001,
+    0.001,
+    0.01
+  ],
+  "selection_seed": 42,
+  "final_seeds": [
+    11,
+    42,
+    73
+  ],
+  "validation": "Use the frozen grouped train/validation/test partitions; choose lambda and checkpoint on condition-balanced validation normalized MSE only. No outer labels used. Ties follow listed weight order.",
+  "scope": "Five grouped outer folds only. Neural solvent/end-concentration holdouts deferred to Stage 5; supported-range sweeps are diagnostics, not held-out validation.",
+  "A": {
+    "inputs": [
+      "log1p concentration_g_l",
+      "polarity",
+      "viscosity_cp",
+      "boiling_point_k",
+      "surface_tension_mn_m"
+    ],
+    "targets": [
+      "bonded_nm",
+      "mobile_nm"
+    ],
+    "head": "softplus(output)*training_target_scale; total=sum",
+    "scale": "condition-weighted training standard deviation per target; floor1e-6",
+    "curvature": "mean squared concentration second derivative of each normalized head, standardized input coordinate"
+  },
+  "B": {
+    "inputs": [
+      "ln concentration_g_l",
+      "uncoated_nm",
+      "total_nm",
+      "solvent_ethyl_acetate",
+      "solvent_hexane",
+      "solvent_toluene"
+    ],
+    "target": "bonded_nm",
+    "head": "historical total*sigmoid(output)",
+    "scale": "historical unweighted training target standard deviation for matched comparison",
+    "curvature": "historical normalized diagonal Hessian over concentration/uncoated/total; includes total envelope"
+  },
+  "weighting": "Inverse-condition-frequency train data loss and validation checkpoint/weight selection, normalized to mean one. Input StandardScaler remains training-only unweighted as historical B. Curvature retains row mean.",
+  "procedures": [
+    "unbounded",
+    "unbounded_clipped",
+    "bounded_zero",
+    "bounded_selected"
+  ],
+  "B_controls": "Reuse archived three-seed row-weighted standard NN, bounded NN, PINN, RF, GB; add clip(RF,0,total). No old runs overwritten.",
+  "disabled": {
+    "hydrodynamic_weight": 0,
+    "velocity_smooth_weight": 0,
+    "monotonic_weight": 0
+  },
+  "deployment": "Separate GroupShuffleSplit(20% validation, seed2026) on all measured records chooses lambda/epoch using seed42; then fit all126 at frozen epoch budget, seed42. No deployment-fit performance used as held-out evidence.",
+  "sweeps": "Three seeds; each outer training solvent concentration min..max, 40 geometric points. For B interpolate total/uncoated between adjacent training condition means; this is a constructed plausible path, not experimental evidence.",
+  "stop": "No architecture/LR grid expansion and no outer-test-driven retuning. Zero curvature is a valid winner. Best in this search is not global optimality."
+}

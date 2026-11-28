@@ -1,16 +1,15 @@
 # Publication preparation status
 
-Updated November 27, 2026. **Stages 1–3 analyses complete locally; changes are not committed. Stages 4–7 not started.**
+Updated November 28, 2026. **Stages 1–4 analyses complete locally. Stage 3 is committed at 085620e; Stage 4 is uncommitted. Stages 5–7 have not started.**
 
 - [Stage 1 evidence handoff](stage_01/HANDOFF.md)
-- [Stage 2 regenerated baseline report](stage_02/REPORT.md) and [handoff](stage_02/HANDOFF.md)
-- [Stage 3 nested-search report](stage_03/REPORT.md) and [next-session handoff](stage_03/HANDOFF.md)
+- [Stage 2 regenerated baselines](stage_02/REPORT.md)
+- [Stage 3 nested-search report](stage_03/REPORT.md)
+- [Stage 4 neural tuning report](stage_04/REPORT.md) and [next-session handoff](stage_04/HANDOFF.md)
 - [Original roadmap](../PUBLICATION_ROADMAP_2026-12-04.md), unchanged
 
-The cloud-only Stage 1–2 commit was unavailable in this checkout. Its scientific prerequisites were regenerated from unchanged sources and verified, with new run provenance. The Stage 2 reported scores reproduce to displayed precision.
+Stage 4 completed 112 neural fits plus matched-training RF controls using existing measured data only. It added a separate recipe-only network, tested four curvature weights with grouped validation and three final seeds, compared bounds against clipping, and saved checkpoints, complete loss traces, predictions, ablations and supported-range diagnostics. All 44 tests pass. Existing source, data, models and results remain preserved.
 
-Stage 3 evaluated the frozen 12-setting RF and 8-setting GB search per target, three inner group folds, ten outer/stress partitions and final seeds 11/42/73, plus one analytical/residual candidate. Tree tuning did not provide a robust gain. The simple-model selector is useful on known-solvent CV/high-end tests but fails unseen-solvent transfer. Full null and negative results are retained.
+The balanced conditional PINN is **not promoted**: a retained seed/fold failure makes it worse overall than the existing row-weighted PINN/RF. Recipe-only clipped NN is promising relative to matched-training RF but does not replace the strong analytical reference or demonstrate solvent transfer. Exported all-data bounded checkpoints are experimental candidates, not universally optimal replacements. Fluid-property estimates do not justify enabling the inactive physics losses.
 
-36 tests pass; all 29 archived run records and 24 campaign runs verify. All original tracked files are preserved. No new data, synthetic augmentation, neural retraining or new physics losses were introduced. All outputs, predictions, fit memberships, parameters, metrics and figures are saved in this repository.
-
-**Commit blocker:** `.git` is read-only in the execution environment, and escalation is disabled. No commit/push succeeded. See the Stage 3 handoff for exact local commit commands once Git metadata is writable. Do not confuse this with the separate earlier block on publishing research artifacts to a public remote.
+The initial cloud-only Stage 1–2 commit was unavailable, so those prerequisites were regenerated with explicit provenance before Stage 3. The user subsequently committed that work. Stage 4 changes remain local because the active environment grants only read access to `.git`. See the handoff for local commit commands when Git metadata is writable.

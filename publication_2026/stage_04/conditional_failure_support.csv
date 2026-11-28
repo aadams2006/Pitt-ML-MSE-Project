@@ -1,0 +1,10 @@
+role,solvent,n,conditions,concentration_min,concentration_max,total_min_nm,total_max_nm,bonded_min_nm,bonded_max_nm
+test,ethyl_acetate,6,2,1.0,3.0,1.23,1.99,0.6,0.74
+test,hexane,10,3,0.05,10.0,0.61,13.18,0.45,0.65
+test,toluene,9,3,0.015,10.0,0.61,0.79,0.44,0.65
+train,ethyl_acetate,21,6,0.15,10.0,0.91,4.21,0.25,1.08
+train,hexane,36,10,0.02,7.0,0.56,9.86,0.34,0.67
+train,toluene,20,6,0.0025,50.0,0.52,0.86,0.34,0.74
+validation,ethyl_acetate,6,1,0.1,0.1,0.65,0.89,0.31,0.39
+validation,hexane,12,3,0.07,0.25,0.68,0.98,0.4,0.69
+validation,toluene,6,2,0.005,0.25,0.53,0.86,0.43,0.53

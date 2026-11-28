@@ -1,0 +1,9 @@
+{
+  "publication_2026/stage4.py": "d7611cea19981c1952c5e2ef0e47b2335c9ce82c0d09b1483a85eeb5fc12ab16",
+  "publication_2026/neural_stage4.py": "360bf7c02a693793c31846b98a887b6487fea09126d148c577ff9dd369584796",
+  "publication_2026/common.py": "8688bf02c312b03129334c9300bcadaa1b62dff497f607afb3e204972ab50fac",
+  "PINN/core.py": "b6a2eb41c8955b480cd95f5fa0ceb048ded49b1251cce66f18cd2d5574705f59",
+  "PINN/physics.py": "6618a0eeeba29ad03f3439242b8375518359fa51c4b4fa795d7230f57cb91ae1",
+  "publication_2026/report_stage4.py": "2a1e69de696421986908519cc525d1ed0571f06d69263867ad696fbf90a7f363",
+  "publication_2026/tests/test_stage4.py": "1d66461e5bfa0c836be04095551d1e875a902920f0c22b3f145d0636f20111a1"
+}

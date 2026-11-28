@@ -1,0 +1,59 @@
+[
+  {
+    "task": "A",
+    "checkpoint": "models/deployment_full_A_foldall_seed42_bounded1_lambda0.01/checkpoint.pt",
+    "curvature_weight": 0.01,
+    "epochs": 523,
+    "architecture": [
+      16,
+      16
+    ],
+    "activation": "tanh",
+    "seed": 42,
+    "input_columns": [
+      "concentration_g_l",
+      "polarity",
+      "viscosity_cp",
+      "boiling_point_k",
+      "surface_tension_mn_m"
+    ],
+    "concentration_transform": "log1p",
+    "output": "two softplus heads times training scales; total=sum",
+    "disabled_physics": [
+      "hydrodynamics",
+      "velocity curvature",
+      "monotonic signs"
+    ],
+    "promotion_status": "experimental_only_not_a_replacement_for_the_existing_reference",
+    "note": "Selected only among the declared weights on internal deployment validation; not the best overall method or a global optimum."
+  },
+  {
+    "task": "B",
+    "checkpoint": "models/deployment_full_B_foldall_seed42_bounded1_lambda0.01/checkpoint.pt",
+    "curvature_weight": 0.01,
+    "epochs": 1123,
+    "architecture": [
+      16,
+      16
+    ],
+    "activation": "tanh",
+    "seed": 42,
+    "input_columns": [
+      "concentration_g_l",
+      "uncoated_nm",
+      "total_nm",
+      "solvent_ethyl_acetate",
+      "solvent_hexane",
+      "solvent_toluene"
+    ],
+    "concentration_transform": "natural log",
+    "output": "measured total times sigmoid; mobile=total-bonded",
+    "disabled_physics": [
+      "hydrodynamics",
+      "velocity curvature",
+      "monotonic signs"
+    ],
+    "promotion_status": "experimental_only_not_a_replacement_for_the_existing_reference",
+    "note": "Selected only among the declared weights on internal deployment validation; not the best overall method or a global optimum."
+  }
+]
