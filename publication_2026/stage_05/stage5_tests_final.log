@@ -1,0 +1,15 @@
+test_calibration_group_separation_and_actual_fit_membership (test_stage5.RobustnessIntegrity.test_calibration_group_separation_and_actual_fit_membership) ... ok
+test_complete_oof_and_stress_coverage (test_stage5.RobustnessIntegrity.test_complete_oof_and_stress_coverage) ... ok
+test_conformal_quantile_coverage_and_physical_intersection (test_stage5.RobustnessIntegrity.test_conformal_quantile_coverage_and_physical_intersection) ... ok
+test_independent_point_metrics_and_component_identity (test_stage5.RobustnessIntegrity.test_independent_point_metrics_and_component_identity) ... ok
+test_measurement_sensitivity_sources_and_A_input_invariance (test_stage5.RobustnessIntegrity.test_measurement_sensitivity_sources_and_A_input_invariance) ... ok
+test_reused_predictions_are_unchanged (test_stage5.RobustnessIntegrity.test_reused_predictions_are_unchanged) ... ok
+test_source_artifact_and_historical_preservation (test_stage5.RobustnessIntegrity.test_source_artifact_and_historical_preservation) ... ok
+test_summary_pairing_and_invalid_exclusion (test_stage5.RobustnessIntegrity.test_summary_pairing_and_invalid_exclusion) ... ok
+test_coverage_width_analysis_hashes_and_selection (test_stage5_analysis.RobustnessAnalysis.test_coverage_width_analysis_hashes_and_selection) ... ok
+test_paired_bootstrap_seed_collapse_and_no_pooled_LOSO_CI (test_stage5_analysis.RobustnessAnalysis.test_paired_bootstrap_seed_collapse_and_no_pooled_LOSO_CI) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 6.741s
+
+OK

@@ -1,0 +1,2 @@
+concentration_g_l,uncoated_nm,total_nm,bonded_nm,source_path,source_row,record_id,solvent,record_type,concentration_g_ml,mobile_nm,group_id,polarity,viscosity_cp,boiling_point_k,surface_tension_mn_m,physical_valid,primary_eligible,exclusion_reason
+40.0,1.45,0.85,0.86,models/feature engineering v1/data FE-V1/toluene+pdms.csv,44,toluene:44,toluene,legacy_individual_reading,0.04,-0.010000000000000009,toluene:40,2.7,0.68,383.75,29.46,False,False,invalid_physical_target

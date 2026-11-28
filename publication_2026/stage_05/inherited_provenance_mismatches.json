@@ -1,0 +1,56 @@
+{
+  "02": [
+    {
+      "path": "publication_2026/common.py",
+      "historical_hash": "8688bf02c312b03129334c9300bcadaa1b62dff497f607afb3e204972ab50fac",
+      "incoming_hash": "d0e8c69156e00c970fc4efdcc32a9fd97fc62f7fcd7fbd5d4ce4faf835b12a30",
+      "current_hash": "d0e8c69156e00c970fc4efdcc32a9fd97fc62f7fcd7fbd5d4ce4faf835b12a30"
+    },
+    {
+      "path": "publication_2026/recover_stage12.py",
+      "historical_hash": "6382757123572070365c935f6a1b9d2953b77f3a40b439ed2c243498ae3f205f",
+      "incoming_hash": "dfe0366d85010013f72612284fe7d5df446ed10b01efca888bac41b50278bc46",
+      "current_hash": "dfe0366d85010013f72612284fe7d5df446ed10b01efca888bac41b50278bc46"
+    }
+  ],
+  "03": [
+    {
+      "path": "publication_2026/common.py",
+      "historical_hash": "8688bf02c312b03129334c9300bcadaa1b62dff497f607afb3e204972ab50fac",
+      "incoming_hash": "d0e8c69156e00c970fc4efdcc32a9fd97fc62f7fcd7fbd5d4ce4faf835b12a30",
+      "current_hash": "d0e8c69156e00c970fc4efdcc32a9fd97fc62f7fcd7fbd5d4ce4faf835b12a30"
+    },
+    {
+      "path": "publication_2026/recover_stage12.py",
+      "historical_hash": "6382757123572070365c935f6a1b9d2953b77f3a40b439ed2c243498ae3f205f",
+      "incoming_hash": "dfe0366d85010013f72612284fe7d5df446ed10b01efca888bac41b50278bc46",
+      "current_hash": "dfe0366d85010013f72612284fe7d5df446ed10b01efca888bac41b50278bc46"
+    },
+    {
+      "path": "publication_2026/stage3.py",
+      "historical_hash": "787e221f249d9478ab620b5beee8e2c19ac06a9a9eb027d08f8e99b654417f76",
+      "incoming_hash": "b59a8ea51f5319fa12b1b10348b64161c0d9a38d6aedc696dc28e3f6f2ab90d2",
+      "current_hash": "b59a8ea51f5319fa12b1b10348b64161c0d9a38d6aedc696dc28e3f6f2ab90d2"
+    }
+  ],
+  "04": [
+    {
+      "path": "publication_2026/stage4.py",
+      "historical_hash": "d7611cea19981c1952c5e2ef0e47b2335c9ce82c0d09b1483a85eeb5fc12ab16",
+      "incoming_hash": "b4f1eae5300fc31ffbecffafd06b5be0407cf98ad7e159700503104238aba48a",
+      "current_hash": "b4f1eae5300fc31ffbecffafd06b5be0407cf98ad7e159700503104238aba48a"
+    },
+    {
+      "path": "publication_2026/neural_stage4.py",
+      "historical_hash": "360bf7c02a693793c31846b98a887b6487fea09126d148c577ff9dd369584796",
+      "incoming_hash": "5e7569f5bc9f6ec758d81c33b221e0a30e7e165cd20f9a716bdf290ad15318e7",
+      "current_hash": "5e7569f5bc9f6ec758d81c33b221e0a30e7e165cd20f9a716bdf290ad15318e7"
+    },
+    {
+      "path": "publication_2026/common.py",
+      "historical_hash": "8688bf02c312b03129334c9300bcadaa1b62dff497f607afb3e204972ab50fac",
+      "incoming_hash": "d0e8c69156e00c970fc4efdcc32a9fd97fc62f7fcd7fbd5d4ce4faf835b12a30",
+      "current_hash": "d0e8c69156e00c970fc4efdcc32a9fd97fc62f7fcd7fbd5d4ce4faf835b12a30"
+    }
+  ]
+}

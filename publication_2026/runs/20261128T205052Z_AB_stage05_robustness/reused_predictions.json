@@ -1,0 +1,177 @@
+[
+  {
+    "context": "grouped_cv_1",
+    "task": "A",
+    "procedure": "clipped_recipe_nn",
+    "rows": 243,
+    "source": "stage4"
+  },
+  {
+    "context": "grouped_cv_1",
+    "task": "A",
+    "procedure": "simple_selected",
+    "rows": 243,
+    "source": "stage3"
+  },
+  {
+    "context": "grouped_cv_1",
+    "task": "B",
+    "procedure": "historical_rf",
+    "rows": 162,
+    "source": "stage2"
+  },
+  {
+    "context": "grouped_cv_1",
+    "task": "B",
+    "procedure": "historical_bounded_nn",
+    "rows": 162,
+    "source": "stage2"
+  },
+  {
+    "context": "grouped_cv_2",
+    "task": "A",
+    "procedure": "clipped_recipe_nn",
+    "rows": 234,
+    "source": "stage4"
+  },
+  {
+    "context": "grouped_cv_2",
+    "task": "A",
+    "procedure": "simple_selected",
+    "rows": 234,
+    "source": "stage3"
+  },
+  {
+    "context": "grouped_cv_2",
+    "task": "B",
+    "procedure": "historical_rf",
+    "rows": 156,
+    "source": "stage2"
+  },
+  {
+    "context": "grouped_cv_2",
+    "task": "B",
+    "procedure": "historical_bounded_nn",
+    "rows": 156,
+    "source": "stage2"
+  },
+  {
+    "context": "grouped_cv_3",
+    "task": "A",
+    "procedure": "clipped_recipe_nn",
+    "rows": 225,
+    "source": "stage4"
+  },
+  {
+    "context": "grouped_cv_3",
+    "task": "A",
+    "procedure": "simple_selected",
+    "rows": 225,
+    "source": "stage3"
+  },
+  {
+    "context": "grouped_cv_3",
+    "task": "B",
+    "procedure": "historical_rf",
+    "rows": 150,
+    "source": "stage2"
+  },
+  {
+    "context": "grouped_cv_3",
+    "task": "B",
+    "procedure": "historical_bounded_nn",
+    "rows": 150,
+    "source": "stage2"
+  },
+  {
+    "context": "grouped_cv_4",
+    "task": "A",
+    "procedure": "clipped_recipe_nn",
+    "rows": 216,
+    "source": "stage4"
+  },
+  {
+    "context": "grouped_cv_4",
+    "task": "A",
+    "procedure": "simple_selected",
+    "rows": 216,
+    "source": "stage3"
+  },
+  {
+    "context": "grouped_cv_4",
+    "task": "B",
+    "procedure": "historical_rf",
+    "rows": 144,
+    "source": "stage2"
+  },
+  {
+    "context": "grouped_cv_4",
+    "task": "B",
+    "procedure": "historical_bounded_nn",
+    "rows": 144,
+    "source": "stage2"
+  },
+  {
+    "context": "grouped_cv_5",
+    "task": "A",
+    "procedure": "clipped_recipe_nn",
+    "rows": 216,
+    "source": "stage4"
+  },
+  {
+    "context": "grouped_cv_5",
+    "task": "A",
+    "procedure": "simple_selected",
+    "rows": 216,
+    "source": "stage3"
+  },
+  {
+    "context": "grouped_cv_5",
+    "task": "B",
+    "procedure": "historical_rf",
+    "rows": 144,
+    "source": "stage2"
+  },
+  {
+    "context": "grouped_cv_5",
+    "task": "B",
+    "procedure": "historical_bounded_nn",
+    "rows": 144,
+    "source": "stage2"
+  },
+  {
+    "context": "leave_one_solvent_out_ethyl_acetate",
+    "task": "A",
+    "procedure": "simple_selected",
+    "rows": 297,
+    "source": "stage3"
+  },
+  {
+    "context": "leave_one_solvent_out_hexane",
+    "task": "A",
+    "procedure": "simple_selected",
+    "rows": 522,
+    "source": "stage3"
+  },
+  {
+    "context": "leave_one_solvent_out_toluene",
+    "task": "A",
+    "procedure": "simple_selected",
+    "rows": 315,
+    "source": "stage3"
+  },
+  {
+    "context": "ood_low_concentration_low",
+    "task": "A",
+    "procedure": "simple_selected",
+    "rows": 351,
+    "source": "stage3"
+  },
+  {
+    "context": "ood_high_concentration_high",
+    "task": "A",
+    "procedure": "simple_selected",
+    "rows": 243,
+    "source": "stage3"
+  }
+]

@@ -1,0 +1,40 @@
+{
+  "finalists": {
+    "A": [
+      "clipped_recipe_nn",
+      "simple_selected"
+    ],
+    "B": [
+      "historical_rf",
+      "historical_bounded_nn"
+    ]
+  },
+  "point_seeds": [
+    11,
+    42,
+    73
+  ],
+  "calibration_seed": 42,
+  "alpha": 0.2,
+  "calibration_fraction": 0.35,
+  "calibration_split_seed": 42,
+  "neural_validation_fraction": 0.2,
+  "neural_split_seed": 42,
+  "protocols": [
+    "grouped_cv",
+    "leave_one_solvent_out",
+    "ood_low_concentration",
+    "ood_high_concentration"
+  ],
+  "reuse": "Primary grouped A NN from Stage4; A selector all protocols from Stage3; grouped B RF/bounded NN from original campaign. No changed training allocation or predictions for reused procedures.",
+  "A_nn": "Stage4 unbounded recipe network, zero curvature, condition-balanced loss/checkpoint; nonnegative component clipping. Same [16,16] architecture and fixed optimization policy.",
+  "A_simple": "Exact Stage3 procedure: bonded inner selection among frozen 20 tree settings; mobile among four simple/hybrid settings. Inner folds and all component fitting restricted to supplied development records.",
+  "B_nn": "Original row-weighted bounded NN, zero curvature; original train-only preprocessing/target scaling/checkpoint policy. Do not use unstable Stage4 balanced B.",
+  "B_rf": "Original 300-tree RF, leaf2, seed-specific, original preprocessor, row weights. Train on same inner train subset as B NN; no clipping of point predictions.",
+  "intervals": "New seed42 procedure trained only on proper-training groups. Neural validation is carved out of proper training; never calibration. Calibration group score=max reading absolute residual; radius order ceil((G+1)*.8), infinity if unavailable. Targetwise intervals. A lower>=0; B intersect [0, supplied measured total]. For raw B RF centers outside physical bounds, empty intersections are represented as lower>upper, width0 and coveragefalse.",
+  "bootstrap": "2000 paired condition draws, fixed seed42; seed MSE averaged within condition before resampling. Pooled tests stratified by solvent with original condition counts. LOSO ranges per held solvent only; no pooled three-solvent population CI.",
+  "summary_sensitivity": "All141 physically valid rows define common 5 group folds. Evaluate only the same 126 original primary readings in each paired arm. Arm1 trains primary-only; arm2 adds training-group summaries. Neural validation groups drawn from primary development only, augmented only with matching summary groups. New summary-only development groups go to training. Both arms use seed42; no calibration sensitivity run.",
+  "measurement_sensitivity": "Seed42 point models; bootstrap observed training within-condition paired total/uncoated residual vectors, same-solvent if available else pooled (flagged), 100 draws per test record. Clip total>=1e-6 and uncoated>=0, record clip frequency. Change inputs only, keep nominal labels. Changes are empirical repeat-reading proxy, not instrument uncertainty or predictive coverage. A measured-thickness perturbations must have no effect; concentration/property measurement precision unavailable.",
+  "synthetic": "No legacy synthetic training/augmentation because parent-disjoint provenance is not established. Residual-resampling sensitivity is diagnostic only, not training.",
+  "stop": "No expanded model search or repairs from outer results. Report failures and non-exchangeable stress-test coverage honestly."
+}
