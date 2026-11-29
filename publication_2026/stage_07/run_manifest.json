@@ -1,0 +1,29 @@
+{
+  "incoming_head": "ec527e23724ae18ceb37e4b25eceb045fb2473c4",
+  "runs": {
+    "02": {
+      "path": "publication_2026/runs/20261127T154337Z_AB_stage02_regenerated",
+      "run_record_sha256": "5cf31a3f94dc30bdd8aa8ff01ef465f29338d5f5b59558d9121deed244bb80e5",
+      "predictions_sha256": "ad0d73e6471d9d479a195e69a6168705b0e21aa5ae85ac3064fc7ce28303d51c"
+    },
+    "03": {
+      "path": "publication_2026/runs/20261127T154651Z_A_stage03_nested",
+      "run_record_sha256": "103bc7c31f942c2b5460bb80e612a2c01b10404e1d1a90acbf5aa1f09f78a7bc",
+      "predictions_sha256": "15c01bd3ba025d583ff31ca7ef4166e7c8008a14678d9dafdaaa147e58054e7a"
+    },
+    "04": {
+      "path": "publication_2026/runs/20261128T153433Z_AB_stage04_neural",
+      "run_record_sha256": "e47e97167bf4acef63a09a388b1e06af47099dd941d2fdd58e972e9fc71f9676",
+      "predictions_sha256": "7f96d7e7e22e3e8f89d83ca61ecb60a68784fbd92f04290e9b538235f4d2eeac"
+    },
+    "05": {
+      "path": "publication_2026/runs/20261128T205052Z_AB_stage05_robustness",
+      "run_record_sha256": "b6b6e81bb1445d89496e975d9e1db0144273fd3af1ec2cf4f31d71f75f75cbd8",
+      "predictions_sha256": "3e42e9bcb90455aaff11527e44bea1e35385d051661915b959dc613434193b58"
+    }
+  },
+  "physics_assumptions": "PINN/datasets/assumptions_2026-11-27",
+  "manuscript_old": "research_paper.tex",
+  "old_manuscript_sha256": "f0d64203bb318c0ef86fd3b1bde77f174ecdfd445837c53f491218e98aed1c93",
+  "scope": "No old result or model modified; no new tuning/augmentation/full-data model."
+}

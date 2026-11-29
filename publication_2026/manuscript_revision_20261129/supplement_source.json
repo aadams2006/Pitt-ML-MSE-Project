@@ -1,0 +1,102 @@
+{
+  "title": "Supplementary Information: Machine Learning for PDMS Thin-Film Thickness Prediction",
+  "subtitle": "Alexander Adams | University of Pittsburgh",
+  "blocks": [
+    {
+      "type": "heading",
+      "text": "Supplementary information"
+    },
+    {
+      "type": "paragraph",
+      "text": "These input definitions and sensitivity diagnostics accompany measured test results. Legacy synthetic scores are historical development results, not primary evidence. Read reproduction/provenance notes before treating the package as submission-ready."
+    },
+    {
+      "type": "table",
+      "id": "table_S1"
+    },
+    {
+      "type": "heading",
+      "text": "S1. Candidate specification and training budgets"
+    },
+    {
+      "type": "paragraph",
+      "text": "The exact frozen grid is publication_2026/stage_03/search_space.json: 20 bonded tree candidates (12 forest/eight boosting) and four mobile families. Three inner grouped folds score condition MSE. NN architecture is fixed at 16/16 tanh; four curvature weights are compared. Stage 5 retains clipped recipe NN/simple selector for A and historical RF/bounded NN for B. Point seeds are 11/42/73, while calibration and summary sensitivity use 42. No architecture, optimizer or patience change follows stress results."
+    },
+    {
+      "type": "paragraph",
+      "text": "Fit memberships and preprocessing reside in timestamped runs. The selector refits on full development; neural fits and matched RF reserve validation. Calibration creates smaller proper-training fits, so interval centers can differ from primary point predictions. Table 5 compares practical procedures; Figure 5 supplies allocation-matched A controls."
+    },
+    {
+      "type": "heading",
+      "text": "S2. Solvent errors and paired ranges"
+    },
+    {
+      "type": "figure",
+      "id": "figure_S1"
+    },
+    {
+      "type": "table",
+      "id": "table_S2"
+    },
+    {
+      "type": "paragraph",
+      "text": "Bootstrap draws share condition IDs across compared models. Grouped/edge draws preserve solvent composition; leave-solvent-out ranges are within each held solvent. Saved indices permit exact reconstruction. Model refitting and unknown batch covariance are omitted, so the ranges are descriptive rather than definitive significance tests."
+    },
+    {
+      "type": "heading",
+      "text": "S3. Summary and perturbation sensitivity"
+    },
+    {
+      "type": "table",
+      "id": "table_S3"
+    },
+    {
+      "type": "paragraph",
+      "text": "Summary-only conditions change the split universe. Both arms use identical expanded-cohort folds and primary test records, rather than comparing incompatible partitions. The invalid record stays excluded. Input perturbations reuse paired training residuals only; they neither perturb targets nor supply new experimental observations."
+    },
+    {
+      "type": "table",
+      "id": "table_S4"
+    },
+    {
+      "type": "paragraph",
+      "text": "Table S4 retains the individual analytical and conventional recipe baselines, including the unfitted LLD reference. A calibrated shape can be useful within the sampled domain without identifying the hydrodynamic or dry-film mechanism. Baseline seeds and training allocations are stated to prevent conflation with three-seed matched neural ablations."
+    },
+    {
+      "type": "heading",
+      "text": "S4. Learning curves and constructed paths"
+    },
+    {
+      "type": "figure",
+      "id": "figure_S2"
+    },
+    {
+      "type": "figure",
+      "id": "figure_S3"
+    },
+    {
+      "type": "paragraph",
+      "text": "Historical learning curves use one outer fold: seed variation is not split variation. Constructed sweeps follow saved supplied-thickness paths inside training-supported concentration limits. Their smoothness is not a measured concentration law. Neither diagnostic resolves independent-data generalization."
+    },
+    {
+      "type": "heading",
+      "text": "S5. Historical synthetic work and provenance"
+    },
+    {
+      "type": "paragraph",
+      "text": "The main text now reports the earlier synthetic benchmarks, Bayesian optimization, mobile-layer comparison and solvent-failure analysis alongside measured-data validation. Historical numbers retain their original populations and input requirements. Source paths and checksums for the restored comparisons are provided in the revision evidence manifest."
+    },
+    {
+      "type": "paragraph",
+      "text": "Stage 7 compares historical source hashes with current bytes, common newline normalizations and available Git versions. Eight source entries across Stages 2-4 remain unmatched (some share the same source file). Earlier checksum tests consequently remain red. Stage 5 source hashes are consistent with recorded sources. Incoming files remain unchanged except status. New figure/table manifests bind derived outputs to numerical inputs and plotting code. A representative checkpoint/refit smoke test does not certify every historical fit."
+    },
+    {
+      "type": "heading",
+      "text": "S6. PI review items"
+    },
+    {
+      "type": "paragraph",
+      "text": "Confirm bonded/mobile operational definitions, substrate preparation, thickness instrument/uncertainty, units, specimen/batch relationships, and record linkage to standard withdrawal/dwell. These are requests to interpret existing records, not collect new data. Confirm authorship/contributions, funding, release permissions and venue. Retain shift failures, undercoverage and provenance qualifications unless new evidence supports an explicit revision."
+    }
+  ]
+}

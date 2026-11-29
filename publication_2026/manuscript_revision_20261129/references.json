@@ -1,0 +1,180 @@
+[
+  {
+    "key": "wilson1982",
+    "authors": "S. D. R. Wilson",
+    "title": "The drag-out problem in film coating theory",
+    "publication": "Journal of Engineering Mathematics 16, 209-221 (1982)",
+    "doi": "10.1007/BF00042717",
+    "url": "https://link.springer.com/article/10.1007/BF00042717",
+    "verification": "Publisher abstract: small-capillary-number asymptotics; not a dry-polymer law.",
+    "verified_date": "2026-11-28"
+  },
+  {
+    "key": "zhang2022",
+    "authors": "Z. Zhang, F. Peng, and K. G. Kornev",
+    "title": "The Thickness and Structure of Dip-Coated Polymer Films in the Liquid and Solid States",
+    "publication": "Micromachines 13(7), 982 (2022)",
+    "doi": "10.3390/mi13070982",
+    "url": "https://www.mdpi.com/2072-666X/13/7/982",
+    "verification": "Publisher full text/abstract; PVB system, not PDMS. Wet-film agreement does not establish dry-film agreement.",
+    "verified_date": "2026-11-28"
+  },
+  {
+    "key": "merzlikine2005",
+    "authors": "A. G. Merzlikine, L. Li, P. M. Jones, and Y.-T. Hsia",
+    "title": "Lubricant layer formation during the dip-coating process: influence of adsorption and viscous flow mechanisms",
+    "publication": "Tribology Letters 18, 279-286 (2005)",
+    "doi": "10.1007/s11249-004-2753-8",
+    "url": "https://link.springer.com/article/10.1007/s11249-004-2753-8",
+    "verification": "Publisher abstract; functional lubricant layers on amorphous carbon. Mechanistic analogy only, not confirmation of this PDMS dataset.",
+    "verified_date": "2026-11-28"
+  },
+  {
+    "key": "faustini2014",
+    "authors": "M. Faustini, D. R. Ceratti, B. Louis, M. Boudot, P.-A. Albouy, C. Boissiere, and D. Grosso",
+    "title": "Engineering functionality gradients by dip coating process in acceleration mode",
+    "publication": "ACS Applied Materials & Interfaces 6(19), 17102-17110 (2014)",
+    "doi": "10.1021/am504770x",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/25145291/",
+    "verification": "Primary article abstract and bibliographic record retrieved through PubMed search; publisher access returned 403. Supports evaporation/viscosity roles, not our missing measurements.",
+    "verified_date": "2026-11-28"
+  },
+  {
+    "key": "cawley2010",
+    "authors": "G. C. Cawley and N. L. C. Talbot",
+    "title": "On Over-fitting in Model Selection and Subsequent Selection Bias in Performance Evaluation",
+    "publication": "Journal of Machine Learning Research 11, 2079-2107 (2010)",
+    "doi": "",
+    "url": "https://jmlr.org/papers/v11/cawley10a.html",
+    "verification": "Publisher abstract and metadata; finite-sample model-selection bias.",
+    "verified_date": "2026-11-28"
+  },
+  {
+    "key": "roberts2017",
+    "authors": "D. R. Roberts, V. Bahn, S. Ciuti, M. S. Boyce, J. Elith, G. Guillera-Arroita, S. Hauenstein, J. J. Lahoz-Monfort, B. Schroeder, W. Thuiller, D. I. Warton, B. A. Wintle, F. Hartig, and C. F. Dormann",
+    "title": "Cross-validation strategies for data with temporal, spatial, hierarchical, or phylogenetic structure",
+    "publication": "Ecography 40(8), 913-929 (2017)",
+    "doi": "10.1111/ecog.02881",
+    "url": "https://nsojournals.onlinelibrary.wiley.com/doi/10.1111/ecog.02881",
+    "verification": "Publisher article; structured validation. Used for statistical design, not coating physics.",
+    "verified_date": "2026-11-28"
+  },
+  {
+    "key": "breiman2001",
+    "authors": "L. Breiman",
+    "title": "Random Forests",
+    "publication": "Machine Learning 45, 5-32 (2001)",
+    "doi": "10.1023/A:1010933404324",
+    "url": "https://link.springer.com/article/10.1023/A:1010933404324",
+    "verification": "Publisher abstract and metadata; forest estimator background.",
+    "verified_date": "2026-11-28"
+  },
+  {
+    "key": "friedman2001",
+    "authors": "J. H. Friedman",
+    "title": "Greedy function approximation: A gradient boosting machine",
+    "publication": "Annals of Statistics 29(5), 1189-1232 (2001)",
+    "doi": "10.1214/aos/1013203451",
+    "url": "https://projecteuclid.org/journals/annals-of-statistics/volume-29/issue-5/Greedy-function-approximation-A-gradient-boosting-machine/10.1214/aos/1013203451.full",
+    "verification": "Article metadata/abstract retrieved through indexed publisher redirect and JSTOR search; direct open rendered an iframe.",
+    "verified_date": "2026-11-28"
+  },
+  {
+    "key": "kingma2015",
+    "authors": "D. P. Kingma and J. Ba",
+    "title": "Adam: A Method for Stochastic Optimization",
+    "publication": "International Conference on Learning Representations (2015); arXiv:1412.6980",
+    "doi": "10.48550/arXiv.1412.6980",
+    "url": "https://arxiv.org/abs/1412.6980",
+    "verification": "Author preprint and conference metadata.",
+    "verified_date": "2026-11-28"
+  },
+  {
+    "key": "bishop1995",
+    "authors": "C. M. Bishop",
+    "title": "Training with noise is equivalent to Tikhonov regularization",
+    "publication": "Neural Computation 7(1), 108-116 (1995)",
+    "doi": "",
+    "url": "https://www.microsoft.com/en-us/research/publication/training-with-noise-is-equivalent-to-tikhonov-regularization/",
+    "verification": "Author-hosted abstract. General derivative-regularization context only; our diagonal-Hessian penalty is not asserted identical to Bishop's first-derivative form.",
+    "verified_date": "2026-11-28"
+  },
+  {
+    "key": "raissi2017",
+    "authors": "M. Raissi, P. Perdikaris, and G. E. Karniadakis",
+    "title": "Physics Informed Deep Learning (Part I): Data-driven Solutions of Nonlinear Partial Differential Equations",
+    "publication": "arXiv:1711.10561 (2017)",
+    "doi": "10.48550/arXiv.1711.10561",
+    "url": "https://arxiv.org/abs/1711.10561",
+    "verification": "Author preprint; distinguishes PDE-residual PINNs from our bounds/empirical smoothness.",
+    "verified_date": "2026-11-28"
+  },
+  {
+    "key": "lei2017",
+    "authors": "J. Lei, M. G'Sell, A. Rinaldo, R. J. Tibshirani, and L. Wasserman",
+    "title": "Distribution-Free Predictive Inference For Regression",
+    "publication": "arXiv:1604.04173, version 2 (2017)",
+    "doi": "10.48550/arXiv.1604.04173",
+    "url": "https://arxiv.org/abs/1604.04173",
+    "verification": "Author preprint; split conformal. Cite retrieved version rather than guessing journal pagination.",
+    "verified_date": "2026-11-28"
+  },
+  {
+    "key": "barber2023",
+    "authors": "R. F. Barber, E. J. Candes, A. Ramdas, and R. J. Tibshirani",
+    "title": "Conformal prediction beyond exchangeability",
+    "publication": "arXiv:2202.13415, version 5 (2023)",
+    "doi": "10.48550/arXiv.2202.13415",
+    "url": "https://arxiv.org/abs/2202.13415",
+    "verification": "Author preprint; exchangeability and shift limitations. Its weighted method is not implemented here.",
+    "verified_date": "2026-11-28"
+  },
+  {
+    "key": "efron1979",
+    "authors": "B. Efron",
+    "title": "Bootstrap Methods: Another Look at the Jackknife",
+    "publication": "Annals of Statistics 7(1), 1-26 (1979)",
+    "doi": "10.1214/aos/1176344552",
+    "url": "https://projecteuclid.org/journals/annals-of-statistics/volume-7/issue-1/Bootstrap-Methods-Another-Look-at-the-Jackknife/10.1214/aos/1176344552.full",
+    "verification": "Primary article abstract and citation retrieved via indexed publisher redirect; direct open was an iframe. General bootstrap reference, not a guarantee for our dependent folds.",
+    "verified_date": "2026-11-28"
+  },
+  {
+    "key": "pedregosa2011",
+    "authors": "F. Pedregosa et al.",
+    "title": "Scikit-learn: Machine Learning in Python",
+    "publication": "Journal of Machine Learning Research 12, 2825-2830 (2011)",
+    "doi": "",
+    "url": "https://jmlr.org/papers/v12/pedregosa11a.html",
+    "verification": "Publisher abstract/metadata; implementation attribution.",
+    "verified_date": "2026-11-28"
+  },
+  {
+    "key": "paszke2019",
+    "authors": "A. Paszke et al.",
+    "title": "PyTorch: An Imperative Style, High-Performance Deep Learning Library",
+    "publication": "Advances in Neural Information Processing Systems 32 (2019); arXiv:1912.01703",
+    "doi": "10.48550/arXiv.1912.01703",
+    "url": "https://arxiv.org/abs/1912.01703",
+    "verification": "Author preprint/NeurIPS metadata; implementation attribution.",
+    "verified_date": "2026-11-28"
+  },
+  {
+    "key": "xu2019",
+    "authors": "L. Xu, M. Skoularidou, A. Cuesta-Infante, and K. Veeramachaneni",
+    "title": "Modeling Tabular Data using Conditional GAN",
+    "publication": "Advances in Neural Information Processing Systems 32 (2019)",
+    "doi": "10.48550/arXiv.1907.00503",
+    "url": "https://arxiv.org/abs/1907.00503",
+    "verification": "Author arXiv abstract and bibliographic record opened November 29, 2026."
+  },
+  {
+    "key": "snoek2012",
+    "authors": "J. Snoek, H. Larochelle, and R. P. Adams",
+    "title": "Practical Bayesian Optimization of Machine Learning Algorithms",
+    "publication": "Advances in Neural Information Processing Systems 25 (2012)",
+    "doi": "10.48550/arXiv.1206.2944",
+    "url": "https://arxiv.org/abs/1206.2944",
+    "verification": "Author arXiv abstract and bibliographic record opened November 29, 2026."
+  }
+]

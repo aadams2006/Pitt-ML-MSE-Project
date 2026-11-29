@@ -1,0 +1,89 @@
+test_coverage_and_metrics (test_baselines.BaselineIntegrity.test_coverage_and_metrics) ... ok
+test_hashes (test_baselines.BaselineIntegrity.test_hashes) ... FAIL
+test_partitions_and_numeric_holdouts (test_baselines.BaselineIntegrity.test_partitions_and_numeric_holdouts) ... ok
+test_preservation_and_task_B_reuse (test_baselines.BaselineIntegrity.test_preservation_and_task_B_reuse) ... FAIL
+test_training_budget_and_weights (test_baselines.BaselineIntegrity.test_training_budget_and_weights) ... ok
+test_citations_labels_and_complete_use (test_manuscript.ManuscriptIntegrity.test_citations_labels_and_complete_use) ... ok
+test_cohort_and_table_precision (test_manuscript.ManuscriptIntegrity.test_cohort_and_table_precision) ... ok
+test_figure_sources_and_artifact_hashes (test_manuscript.ManuscriptIntegrity.test_figure_sources_and_artifact_hashes) ... ok
+test_grouped_table_independent_metrics (test_manuscript.ManuscriptIntegrity.test_grouped_table_independent_metrics) ... ok
+test_physical_violation_and_interval_claims (test_manuscript.ManuscriptIntegrity.test_physical_violation_and_interval_claims) ... ok
+test_preservation_and_review_source_manifest (test_manuscript.ManuscriptIntegrity.test_preservation_and_review_source_manifest) ... ok
+test_representative_refit_and_checkpoint (test_manuscript.ManuscriptIntegrity.test_representative_refit_and_checkpoint) ... ok
+test_all_fit_membership_and_preprocessing (test_stage3.NestedIntegrity.test_all_fit_membership_and_preprocessing) ... ok
+test_feature_poison_unknown_categories_and_hybrid_refit (test_stage3.NestedIntegrity.test_feature_poison_unknown_categories_and_hybrid_refit) ... ok
+test_hashes_and_frozen_spec (test_stage3.NestedIntegrity.test_hashes_and_frozen_spec) ... FAIL
+test_inner_scores_selection_and_no_missing_candidates (test_stage3.NestedIntegrity.test_inner_scores_selection_and_no_missing_candidates) ... ok
+test_outer_coverage_and_selected_configs (test_stage3.NestedIntegrity.test_outer_coverage_and_selected_configs) ... ok
+test_totals_metrics_and_paired_differences (test_stage3.NestedIntegrity.test_totals_metrics_and_paired_differences) ... ok
+test_A_inference_isolation_and_output_projection_controls (test_stage4.NeuralIntegrity.test_A_inference_isolation_and_output_projection_controls) ... ok
+test_checkpoint_histories_and_lambda_selection (test_stage4.NeuralIntegrity.test_checkpoint_histories_and_lambda_selection) ... ok
+test_deployment_not_mixed_with_evaluation (test_stage4.NeuralIntegrity.test_deployment_not_mixed_with_evaluation) ... ok
+test_fit_isolation_training_scaling_and_disabled_physics (test_stage4.NeuralIntegrity.test_fit_isolation_training_scaling_and_disabled_physics) ... ok
+test_independent_metrics_and_supported_sweeps (test_stage4.NeuralIntegrity.test_independent_metrics_and_supported_sweeps) ... ok
+test_manifests_and_historical_preservation (test_stage4.NeuralIntegrity.test_manifests_and_historical_preservation) ... FAIL
+test_prediction_coverage_bounds_and_reconstruction (test_stage4.NeuralIntegrity.test_prediction_coverage_bounds_and_reconstruction) ... ok
+test_recipe_curvature_has_finite_training_gradients (test_stage4.NeuralIntegrity.test_recipe_curvature_has_finite_training_gradients) ... ok
+test_calibration_group_separation_and_actual_fit_membership (test_stage5.RobustnessIntegrity.test_calibration_group_separation_and_actual_fit_membership) ... ok
+test_complete_oof_and_stress_coverage (test_stage5.RobustnessIntegrity.test_complete_oof_and_stress_coverage) ... ok
+test_conformal_quantile_coverage_and_physical_intersection (test_stage5.RobustnessIntegrity.test_conformal_quantile_coverage_and_physical_intersection) ... ok
+test_independent_point_metrics_and_component_identity (test_stage5.RobustnessIntegrity.test_independent_point_metrics_and_component_identity) ... ok
+test_measurement_sensitivity_sources_and_A_input_invariance (test_stage5.RobustnessIntegrity.test_measurement_sensitivity_sources_and_A_input_invariance) ... ok
+test_reused_predictions_are_unchanged (test_stage5.RobustnessIntegrity.test_reused_predictions_are_unchanged) ... ok
+test_source_artifact_and_historical_preservation (test_stage5.RobustnessIntegrity.test_source_artifact_and_historical_preservation) ... ok
+test_summary_pairing_and_invalid_exclusion (test_stage5.RobustnessIntegrity.test_summary_pairing_and_invalid_exclusion) ... ok
+test_coverage_width_analysis_hashes_and_selection (test_stage5_analysis.RobustnessAnalysis.test_coverage_width_analysis_hashes_and_selection) ... ok
+test_paired_bootstrap_seed_collapse_and_no_pooled_LOSO_CI (test_stage5_analysis.RobustnessAnalysis.test_paired_bootstrap_seed_collapse_and_no_pooled_LOSO_CI) ... ok
+
+======================================================================
+FAIL: test_hashes (test_baselines.BaselineIntegrity.test_hashes)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\alexg\Downloads\Pitt-ML-MSE-Project\publication_2026\tests\test_baselines.py", line 12, in test_hashes
+    for p,h in r['source_files'].items():self.assertEqual(sha(ROOT/p),h)
+                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'd0e8c69156e00c970fc4efdcc32a9fd97fc62f7fcd7fbd5d4ce4faf835b12a30' != '8688bf02c312b03129334c9300bcadaa1b62dff497f607afb3e204972ab50fac'
+- d0e8c69156e00c970fc4efdcc32a9fd97fc62f7fcd7fbd5d4ce4faf835b12a30
++ 8688bf02c312b03129334c9300bcadaa1b62dff497f607afb3e204972ab50fac
+
+
+======================================================================
+FAIL: test_preservation_and_task_B_reuse (test_baselines.BaselineIntegrity.test_preservation_and_task_B_reuse)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\alexg\Downloads\Pitt-ML-MSE-Project\publication_2026\tests\test_baselines.py", line 34, in test_preservation_and_task_B_reuse
+    for p,h in initial['files'].items():self.assertEqual(sha(ROOT/p),h,p)
+                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: '8a7c76d446bea5e9f232a39028d02ec5e3df04a5a3051e73814a577a6d93022b' != 'c41ef30d4959756d5b13286d9921081ed57a7aee281b30c986bcf1e90dc776ef'
+- 8a7c76d446bea5e9f232a39028d02ec5e3df04a5a3051e73814a577a6d93022b
++ c41ef30d4959756d5b13286d9921081ed57a7aee281b30c986bcf1e90dc776ef
+ : PUBLICATION_ROADMAP_2026-12-04.md
+
+======================================================================
+FAIL: test_hashes_and_frozen_spec (test_stage3.NestedIntegrity.test_hashes_and_frozen_spec)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\alexg\Downloads\Pitt-ML-MSE-Project\publication_2026\tests\test_stage3.py", line 18, in test_hashes_and_frozen_spec
+    for p,h in r['source_files'].items():self.assertEqual(sha(ROOT/p),h,p)
+                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'd0e8c69156e00c970fc4efdcc32a9fd97fc62f7fcd7fbd5d4ce4faf835b12a30' != '8688bf02c312b03129334c9300bcadaa1b62dff497f607afb3e204972ab50fac'
+- d0e8c69156e00c970fc4efdcc32a9fd97fc62f7fcd7fbd5d4ce4faf835b12a30
++ 8688bf02c312b03129334c9300bcadaa1b62dff497f607afb3e204972ab50fac
+ : publication_2026/common.py
+
+======================================================================
+FAIL: test_manifests_and_historical_preservation (test_stage4.NeuralIntegrity.test_manifests_and_historical_preservation)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\alexg\Downloads\Pitt-ML-MSE-Project\publication_2026\tests\test_stage4.py", line 16, in test_manifests_and_historical_preservation
+    for p,h in r['source_files'].items():self.assertEqual(sha(ROOT/p),h,p)
+                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'b4f1eae5300fc31ffbecffafd06b5be0407cf98ad7e159700503104238aba48a' != 'd7611cea19981c1952c5e2ef0e47b2335c9ce82c0d09b1483a85eeb5fc12ab16'
+- b4f1eae5300fc31ffbecffafd06b5be0407cf98ad7e159700503104238aba48a
++ d7611cea19981c1952c5e2ef0e47b2335c9ce82c0d09b1483a85eeb5fc12ab16
+ : publication_2026/stage4.py
+
+----------------------------------------------------------------------
+Ran 36 tests in 139.333s
+
+FAILED (failures=4)

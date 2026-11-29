@@ -1,0 +1,20 @@
+{
+  "status": "Frozen research procedures, not a new deployment promotion",
+  "A": [
+    "simple_selected: nested 20-candidate bonded tree selector + four-family mobile selector, three inner group folds, full outer-development refit",
+    "clipped_recipe_nn: fixed 16/16 tanh, condition-balanced, log1p concentration + four descriptors, zero curvature, nonnegative component clipping"
+  ],
+  "B": [
+    "historical_rf: 300 trees, leaf2, row-weighted, natural log concentration + uncoated + total + solvent indicators, matched inner train allocation",
+    "historical_bounded_nn: archived row-weighted total*sigmoid NN, zero curvature, natural-log inputs, internal checkpoint"
+  ],
+  "point_seeds": [
+    11,
+    42,
+    73
+  ],
+  "calibration_seed": 42,
+  "new_full_data_fits": false,
+  "deployment_note": "Stage 4 all-data constrained checkpoints are experimental and untested as full-data fits. They are not the winning OOF model and are not silently promoted.",
+  "inference_scope": "inference_example.py loads explicit Stage 4-format neural checkpoint. Forest/simple procedures remain reproducible through frozen source/configs; no unsafe pickle export added."
+}

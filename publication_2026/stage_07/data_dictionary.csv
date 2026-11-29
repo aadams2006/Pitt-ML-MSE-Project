@@ -1,0 +1,65 @@
+column,unit,role,definition_or_limitation
+concentration_g_l,g/L,A and B recipe input,"Numeric condition key; A log1p, B natural log; canonical source-unit mapping"
+uncoated_nm,nm,B measured input,Excluded from A; source operational definition needs PI confirmation
+total_nm,nm,A target / B measured input,"B total is supplied, never scored as a forecast"
+bonded_nm,nm,A and B target,Source measurement label; metrology not inferred
+source_path,source-defined,Audit/provenance metadata,Not used as predictive feature; retain exact original column and values
+source_row,source-defined,Audit/provenance metadata,Not used as predictive feature; retain exact original column and values
+record_id,identifier,Provenance,Source row identity; not verified specimen/batch identity
+solvent,category,Grouping / encoding,Three observed identities
+record_type,source-defined,Audit/provenance metadata,Not used as predictive feature; retain exact original column and values
+concentration_g_ml,g/mL,Derived metadata,canonical g/L divided by 1000
+mobile_nm,nm,Derived target,total_nm - bonded_nm; shares measurement covariance
+group_id,identifier,Split unit,Solvent plus canonical numeric concentration
+polarity,source scale,A solvent descriptor,Fixed solvent-level descriptor; not solution measurement
+viscosity_cp,cP,A solvent descriptor,Pure-solvent descriptor; distinct from estimated solution viscosity
+boiling_point_k,K,A solvent descriptor,Fixed solvent descriptor
+surface_tension_mn_m,mN/m,A solvent descriptor,Fixed pure-solvent descriptor
+physical_valid,source-defined,Audit/provenance metadata,Not used as predictive feature; retain exact original column and values
+primary_eligible,source-defined,Audit/provenance metadata,Not used as predictive feature; retain exact original column and values
+exclusion_reason,source-defined,Audit/provenance metadata,Not used as predictive feature; retain exact original column and values
+solvent_ethyl_acetate,binary,B solvent indicator,One-hot identity; A NN uses fixed descriptors instead
+solvent_hexane,binary,B solvent indicator,One-hot identity; A NN uses fixed descriptors instead
+solvent_toluene,binary,B solvent indicator,One-hot identity; A NN uses fixed descriptors instead
+template_source_file,source-defined,Audit/provenance metadata,Not used as predictive feature; retain exact original column and values
+template_source_csv_line,source-defined,Audit/provenance metadata,Not used as predictive feature; retain exact original column and values
+dataset_kind,source-defined,Audit/provenance metadata,Not used as predictive feature; retain exact original column and values
+Withdrawal Velocity (mm/s),mm/s,Assumed metadata,1 mm/s standard protocol; row linkage unverified
+Viscosity (cP),cP,Estimated scenario / diagnostic,Not an observed solution property or active physics-loss label; see assumptions_2026-11-27/ASSUMPTIONS.md
+Surface Tension (mN/m),mN/m,Estimated scenario / diagnostic,Not an observed solution property or active physics-loss label; see assumptions_2026-11-27/ASSUMPTIONS.md
+Solution Density (kg/m3),kg/m3,Estimated scenario / diagnostic,Not an observed solution property or active physics-loss label; see assumptions_2026-11-27/ASSUMPTIONS.md
+Wet-to-Dry Mobile Factor,dimensionless or source-defined,Estimated scenario / diagnostic,Not an observed solution property or active physics-loss label; see assumptions_2026-11-27/ASSUMPTIONS.md
+LLD Applicable,binary,Physics eligibility,Zero for current experimental cohort
+Experiment ID,source-defined,Audit/provenance metadata,Not used as predictive feature; retain exact original column and values
+measurement_source,source-defined,Audit/provenance metadata,Not used as predictive feature; retain exact original column and values
+unit_confirmation,source-defined,Audit/provenance metadata,Not used as predictive feature; retain exact original column and values
+regime_evidence,source-defined,Audit/provenance metadata,Not used as predictive feature; retain exact original column and values
+physics_solvent,source-defined,Audit/provenance metadata,Not used as predictive feature; retain exact original column and values
+physics_concentration_g_l,source-defined,Audit/provenance metadata,Not used as predictive feature; retain exact original column and values
+physics_row_id,source-defined,Audit/provenance metadata,Not used as predictive feature; retain exact original column and values
+speed_status,source-defined,Audit/provenance metadata,Not used as predictive feature; retain exact original column and values
+Dwell Time (s),s,Assumed metadata,20 s standard protocol; row linkage unverified
+dwell_status,source-defined,Audit/provenance metadata,Not used as predictive feature; retain exact original column and values
+property_status,source-defined,Audit/provenance metadata,Not used as predictive feature; retain exact original column and values
+concentration_status,source-defined,Audit/provenance metadata,Not used as predictive feature; retain exact original column and values
+temperature_status,source-defined,Audit/provenance metadata,Not used as predictive feature; retain exact original column and values
+wet_dry_status,source-defined,Audit/provenance metadata,Not used as predictive feature; retain exact original column and values
+baseline_label_eligible,source-defined,Audit/provenance metadata,Not used as predictive feature; retain exact original column and values
+physics_estimate_valid,source-defined,Audit/provenance metadata,Not used as predictive feature; retain exact original column and values
+physics_issue,source-defined,Audit/provenance metadata,Not used as predictive feature; retain exact original column and values
+polymer_volume_fraction,dimensionless or source-defined,Estimated scenario / diagnostic,Not an observed solution property or active physics-loss label; see assumptions_2026-11-27/ASSUMPTIONS.md
+viscosity_scenario_min_cp,cP,Estimated scenario / diagnostic,Not an observed solution property or active physics-loss label; see assumptions_2026-11-27/ASSUMPTIONS.md
+viscosity_scenario_max_cp,cP,Estimated scenario / diagnostic,Not an observed solution property or active physics-loss label; see assumptions_2026-11-27/ASSUMPTIONS.md
+surface_tension_scenario_min_mn_m,mN/m,Estimated scenario / diagnostic,Not an observed solution property or active physics-loss label; see assumptions_2026-11-27/ASSUMPTIONS.md
+surface_tension_scenario_max_mn_m,mN/m,Estimated scenario / diagnostic,Not an observed solution property or active physics-loss label; see assumptions_2026-11-27/ASSUMPTIONS.md
+density_analogue_min_kg_m3,kg/m3,Estimated scenario / diagnostic,Not an observed solution property or active physics-loss label; see assumptions_2026-11-27/ASSUMPTIONS.md
+density_analogue_max_kg_m3,kg/m3,Estimated scenario / diagnostic,Not an observed solution property or active physics-loss label; see assumptions_2026-11-27/ASSUMPTIONS.md
+capillary_number_scenario,dimensionless or source-defined,Estimated scenario / diagnostic,Not an observed solution property or active physics-loss label; see assumptions_2026-11-27/ASSUMPTIONS.md
+lld_wet_scenario_nm,nm,Estimated scenario / diagnostic,Not an observed solution property or active physics-loss label; see assumptions_2026-11-27/ASSUMPTIONS.md
+lld_wet_model_min_nm,nm,Estimated scenario / diagnostic,Not an observed solution property or active physics-loss label; see assumptions_2026-11-27/ASSUMPTIONS.md
+lld_wet_model_max_nm,nm,Estimated scenario / diagnostic,Not an observed solution property or active physics-loss label; see assumptions_2026-11-27/ASSUMPTIONS.md
+mobile_q0_scenario_nm,nm,Estimated scenario / diagnostic,Not an observed solution property or active physics-loss label; see assumptions_2026-11-27/ASSUMPTIONS.md
+mobile_q05_scenario_nm,nm,Estimated scenario / diagnostic,Not an observed solution property or active physics-loss label; see assumptions_2026-11-27/ASSUMPTIONS.md
+mobile_q1_scenario_nm,nm,Estimated scenario / diagnostic,Not an observed solution property or active physics-loss label; see assumptions_2026-11-27/ASSUMPTIONS.md
+mobile_model_min_nm,nm,Estimated scenario / diagnostic,Not an observed solution property or active physics-loss label; see assumptions_2026-11-27/ASSUMPTIONS.md
+mobile_model_max_nm,nm,Estimated scenario / diagnostic,Not an observed solution property or active physics-loss label; see assumptions_2026-11-27/ASSUMPTIONS.md

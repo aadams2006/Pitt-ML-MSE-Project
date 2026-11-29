@@ -1,0 +1,332 @@
+{
+  "title": "Predicting bonded and mobile PDMS film thickness from sparse dip-coating data: grouped validation, physical constraints, and limits of transfer",
+  "subtitle": "PI review draft | November 28, 2026 | Authorship and venue pending confirmation",
+  "blocks": [
+    {
+      "type": "heading",
+      "text": "Abstract"
+    },
+    {
+      "type": "paragraph",
+      "text": "Sparse coating datasets can yield optimistic prediction scores when repeated conditions, measured-thickness inputs, or synthetic descendants cross validation boundaries. This retrospective study separates recipe-only prediction of bonded and mobile poly(dimethylsiloxane) (PDMS) thickness from conditional inference requiring measured total thickness. An audit of 142 source records retained 126 readings in 36 solvent-concentration conditions across hexane, toluene, and ethyl acetate. Conventional regressors, analytical-shape comparators, and constrained neural networks were evaluated using grouped out-of-fold (OOF) predictions, three optimization seeds, solvent holdouts, and concentration-edge tests. In grouped validation, the recipe simple-model selector achieved mobile/derived-total condition RMSEs of 0.322/0.307 nm, compared with 0.766/0.754 nm for a clipped neural network. Conditional random forest and bounded neural inference achieved bonded RMSEs of 0.102 and 0.106 nm; these scores address a different input-availability problem. Both tasks deteriorated under distribution shift. The conditional forest violated supplied-total bounds in 4.8-7.1% of solvent-holdout readings, and some nominal 80% targetwise intervals covered every reading in only 66.7% of held-out conditions. Including summary records increased recipe-neural mobile error by approximately 53% on paired sensitivity partitions. Bounds and empirical curvature penalties therefore did not establish transferable coating physics. The contribution is a reproducible separation of predictive tasks and validation populations, with explicit evidence for accuracy, physical admissibility, uncertainty failure, and applicability limits using existing data only."
+    },
+    {
+      "type": "paragraph",
+      "text": "Keywords: dip coating; PDMS; grouped validation; thin-film thickness; physical constraints; conformal prediction."
+    },
+    {
+      "type": "heading",
+      "text": "1. Introduction"
+    },
+    {
+      "type": "paragraph",
+      "text": "Predicting a dry polymer coating requires distinguishing liquid entrained at withdrawal from polymer remaining after solvent loss and interfacial attachment. The Landau-Levich-Derjaguin (LLD) framework describes liquid-film entrainment in a restricted small-capillary-number regime [@wilson1982]. Experiments on polyvinyl butyral in benzyl alcohol illustrate that agreement for liquid thickness need not extend to the solid film [@zhang2022]. A useful predictor must identify both its target and the measurements available when a prediction is requested."
+    },
+    {
+      "type": "paragraph",
+      "text": "Prior lubricant-film work separates adsorption-associated bonded material from a mobile fraction produced by viscous entrainment [@merzlikine2005]. This motivates target separation but does not establish the same microscopic mechanism in the present PDMS data. Evaporation and viscosity can alter deposited profiles, as demonstrated in acceleration-mode dip coating [@faustini2014]. Without measured solution properties and a validated wet-to-dry conversion, an apparent hydrodynamic fit can instead be a fitted concentration response."
+    },
+    {
+      "type": "paragraph",
+      "text": "Small-data regression adds a validation problem. Finite-sample model selection can bias subsequent evaluation [@cawley2010], and structured observations require a validation design matching the intended prediction domain [@roberts2017]. Repeated readings at one solvent/concentration cannot be treated as independent new processing conditions. Synthetic rows are likewise not independent experimental confirmation when their measured parents are unknown. This study asks how accurately existing recipe inputs predict component thicknesses, how supplying measured total changes that problem, and whether bounds and curvature improve accuracy, physical validity or transfer. No new experiments, governing-law identification or broad deployment claim is made."
+    },
+    {
+      "type": "heading",
+      "text": "2. Data and prediction tasks"
+    },
+    {
+      "type": "heading",
+      "text": "2.1. Experimental records and audit"
+    },
+    {
+      "type": "paragraph",
+      "text": "The source tables describe PDMS in hexane, toluene and ethyl acetate. Of 142 canonical records, 15 toluene rows are workbook summaries and one individual toluene record has bonded thickness 0.86 nm exceeding total thickness 0.85 nm. These 16 records are excluded from primary fitting and evaluation; original values remain preserved. The retained 126 readings form 36 solvent-by-numeric-concentration groups (Table 1 and Figure 1). Repeated readings remain within their condition, but source metadata do not establish specimen or batch independence. Unequal group sizes motivate condition-weighted reporting."
+    },
+    {
+      "type": "paragraph",
+      "text": "Concentration uses canonical g/L and thickness nm. Source headers and conversions are retained in the data dictionary; the canonical mapping is an audit convention, not a new measurement. Reported standard withdrawal of 1 mm/s and dwell of 20 s remain assumptions because record-level linkage is unavailable. The 65 cSt polymer specification does not establish diluted-solution viscosity. Solution viscosity, surface tension, density, temperature and wet-to-dry conversion are not measured in these modeling records. Estimated property scenarios do not activate hydrodynamic losses. The uncoated, bonded and total labels follow the source tables; substrate preparation, metrology and the operational bonded-layer protocol require confirmation from existing laboratory records before submission."
+    },
+    {
+      "type": "table",
+      "id": "table_01"
+    },
+    {
+      "type": "figure",
+      "id": "figure_01"
+    },
+    {
+      "type": "heading",
+      "text": "2.2. Distinct input-availability problems"
+    },
+    {
+      "type": "equation",
+      "id": "eq_balance",
+      "latex": "h_M=h_T-h_B,\\qquad h_T=h_B+h_M",
+      "description": "Mobile thickness is derived from paired total and bonded readings; it is not an independent assay."
+    },
+    {
+      "type": "paragraph",
+      "text": "Task A is recipe-only forecasting. Neural inputs are concentration and four fixed solvent descriptors: polarity, viscosity, boiling point and surface tension. Candidate trees also compare solvent-indicator encodings. Measured uncoated, total and bonded thickness are excluded at inference and from prediction bounds. Bonded and mobile outputs are fitted separately; predicted total is their sum. Descriptors encode only three solvent identities and cannot identify causal property effects."
+    },
+    {
+      "type": "paragraph",
+      "text": "Task B is conditional inference. It receives concentration, uncoated thickness, measured total and solvent indicators, predicts bonded thickness, and derives mobile thickness by subtraction. Its stronger scores are not improvements in recipe-only prediction. Bonded and mobile errors have equal magnitude; total reconstruction is an identity, not a predictive achievement. Table S1 lists input roles and units."
+    },
+    {
+      "type": "equation",
+      "id": "eq_bound",
+      "latex": "\\widehat h_B=h_T\\sigma(f_\\theta(x)),\\qquad \\widehat h_M=h_T-\\widehat h_B",
+      "description": "Task B bounded neural output; sigma is the logistic function and total thickness h_T is supplied."
+    },
+    {
+      "type": "heading",
+      "text": "2.3. Physical interpretation of analytical comparators"
+    },
+    {
+      "type": "equation",
+      "id": "eq_lld",
+      "latex": "h_{\\mathrm{wet}}\\simeq0.94\\sqrt{\\frac{\\gamma}{\\rho g}}\\left(\\frac{\\mu U}{\\gamma}\\right)^{2/3}",
+      "description": "Wet-film reference with dynamic viscosity mu, surface tension gamma, density rho, speed U and acceleration g, in consistent SI units."
+    },
+    {
+      "type": "paragraph",
+      "text": "Equation (3) describes wet liquid entrainment, not a validated dry mobile-layer law. Multiplication by polymer volume fraction additionally assumes a solids-retention and evaporation scenario. The fitted LLD-shaped and saturation comparators here are empirical recipe functions. Their scale factors may absorb missing effects and have no identified mechanistic meaning. Mobile comparators are never scored as bonded predictors. Missing solution measurements and fixed standard-speed assumptions prevent a meaningful velocity-dependence or LLD-residual test."
+    },
+    {
+      "type": "heading",
+      "text": "3. Models and evaluation methods"
+    },
+    {
+      "type": "heading",
+      "text": "3.1. Candidate procedures and training allocations"
+    },
+    {
+      "type": "paragraph",
+      "text": "The simple recipe selector uses three inner grouped folds to choose a bonded predictor among 20 frozen random-forest and gradient-boosting configurations [@breiman2001; @friedman2001]. Mobile prediction is selected among local linear, scaled LLD-shaped, saturating and analytical-plus-ridge-residual procedures. Local models use solvent-specific training subsets when supported and a pooled training-only fallback for unseen solvents. Both hybrid components are fitted inside the same partition. Selected components use full outer development; exact grids and per-fold selections are archived."
+    },
+    {
+      "type": "equation",
+      "id": "eq_saturation",
+      "latex": "\\widehat h_M(c)=\\frac{a c}{k+c},\\qquad a>0,\\ k>0",
+      "description": "Saturating comparator: amplitude a has thickness units and k has concentration units. This is a phenomenological shape, not identified adsorption kinetics."
+    },
+    {
+      "type": "paragraph",
+      "text": "Neural models use two 16-unit tanh hidden layers, Adam with learning rate 0.001 and weight decay 0.0001, gradient clipping at 10, at most 1,500 epochs and patience 150 [@kingma2015]. Task A uses log(1+c), training-only standardization and training-scale-normalized outputs. Unbounded outputs, nonnegative clipping, softplus outputs and softplus with selected curvature are compared. Task B follows the archived natural-log concentration and total-times-sigmoid architecture. Internal validation chooses checkpoints; outer tests never set scaling, epochs or penalty strength."
+    },
+    {
+      "type": "paragraph",
+      "text": "Matched neural ablations remain on their inner training subset instead of adding validation rows after checkpoint selection. Task A includes an RF on that same subset with condition weighting; its full-development selector is separately labeled as a larger-allocation reference (Figure 3). Retained B RF uses 300 trees, minimum leaf size 2 and the same subset as the historical row-weighted bounded NN. The later condition-balanced B experiment changes training/checkpoint weighting, so it is not a pure bounds-only comparison with the historical policy."
+    },
+    {
+      "type": "equation",
+      "id": "eq_loss",
+      "latex": "\\mathcal{L}=\\frac{1}{NK}\\sum_{i=1}^{N}w_i\\sum_{t=1}^{K}\\left(\\frac{\\widehat h_{it}-h_{it}}{s_t}\\right)^2+\\lambda\\mathcal{R},\\quad w_i\\propto\\frac{1}{n_{g(i)}}",
+      "description": "Weights have mean one; s_t is a training-only target scale and K counts fitted component outputs. Historical B uses w_i=1."
+    },
+    {
+      "type": "heading",
+      "text": "3.2. Bounds, smoothness and physics-informed terminology"
+    },
+    {
+      "type": "equation",
+      "id": "eq_curvature",
+      "latex": "\\mathcal{R}_A=\\frac{1}{2N}\\sum_{i=1}^{N}\\sum_{t=1}^{2}\\left[\\frac{\\partial^2(\\widehat h_{it}/s_t)}{\\partial z_c^2}\\right]^2",
+      "description": "A uses standardized transformed concentration z_c. B averages analogous diagonal second derivatives over standardized concentration, uncoated and total thickness, differentiating the total envelope."
+    },
+    {
+      "type": "paragraph",
+      "text": "Derivative regularization must be distinguished from enforcement of a measured physical law [@bishop1995]. Equation (6) is the empirical penalty, not the first-derivative form derived by Bishop. Four weights (0, 0.0001, 0.001, 0.01) are selected by internal validation at seed 42; final comparisons use seeds 11, 42 and 73. Hydrodynamic, velocity-curvature and monotonic-sign losses stay zero. Unlike PDE-residual physics-informed networks [@raissi2017], these models impose admissibility and empirical smoothness. PINN is retained only to identify historical artifacts."
+    },
+    {
+      "type": "paragraph",
+      "text": "Finalists were retained after exploratory grouped results had been inspected. Their grouped scores are therefore not untouched confirmatory evidence of model choice. Stage 5 froze procedures before new stress/sensitivity fits, but some analytical stress predictions were reused from earlier analyses. Comparisons remain retrospective, with training-only parameter selection and no external validation. No failure was removed and no architecture/patience search followed test errors."
+    },
+    {
+      "type": "heading",
+      "text": "3.3. Condition-level validation and metrics"
+    },
+    {
+      "type": "paragraph",
+      "text": "Five outer GroupKFold partitions assign whole solvent-concentration conditions to development or test; every primary reading receives one OOF prediction per procedure and seed. Internal grouped validation stays inside development. Three leave-one-solvent-out splits assess the three specific unseen solvents. Low/high tests hold out numeric concentration extremes using frozen baseline partitions. These tests change the prediction domain and are not interchangeable risk estimates [@roberts2017]."
+    },
+    {
+      "type": "equation",
+      "id": "eq_rmse",
+      "latex": "\\mathrm{RMSE}_{\\mathrm{cond}}=\\left[\\frac{1}{G}\\sum_{g=1}^{G}\\frac{1}{n_g}\\sum_{i\\in g}(\\widehat h_i-h_i)^2\\right]^{1/2}",
+      "description": "Each condition has equal weight. Condition MAE is analogous with absolute residuals; row R-squared is separately labeled."
+    },
+    {
+      "type": "paragraph",
+      "text": "Main tables average three seed-specific condition RMSEs. Seed SD is optimization variability, not a confidence interval. Final physical violations require nonnegative components for A and 0 <= bonded <= supplied total for B, with a 1e-6 nm tolerance. RF outputs are not clipped after test inspection. Conservation is checked separately from bound validity."
+    },
+    {
+      "type": "heading",
+      "text": "3.4. Intervals and paired descriptive ranges"
+    },
+    {
+      "type": "paragraph",
+      "text": "For each outer split, 35% of development conditions are reserved for calibration at fixed seed 42. Fitting, internal neural validation and analytical selection use only the proper-training pool. Calibration scores are condition-maximum absolute residuals, separately for each target, adapting split-conformal ranking to conditions [@lei2017]. Exchangeability of scored conditions and their reading structures is not established here."
+    },
+    {
+      "type": "equation",
+      "id": "eq_conformal",
+      "latex": "S_g=\\max_{i\\in g}|h_i-\\widehat h_i|,\\quad k=\\lceil(G_{\\mathrm{cal}}+1)(1-\\alpha)\\rceil",
+      "description": "q is the kth score (infinite if unavailable), alpha=0.2. Intervals [prediction-q,prediction+q] intersect [0,infinity) for A or [0,supplied total] for B. Empty intersections count uncovered."
+    },
+    {
+      "type": "paragraph",
+      "text": "Interval centers come from proper-training models rather than larger point-prediction fits. Coverage requires every test reading in a condition to be covered; widths average readings. Intervals are targetwise, not joint multi-target guarantees. Physical intersection does not account for measurement error in total. Distribution shift can defeat exchangeability arguments [@barber2023]; no shift-robust guarantee or post-test adjustment of alpha is made."
+    },
+    {
+      "type": "paragraph",
+      "text": "Descriptive ranges use 2,000 paired bootstrap resamples of conditions [@efron1979]. Reading MSE is averaged within condition and then across seeds, preventing seed/fold pseudo-replication. Grouped/edge resampling preserves the solvent mixture; solvent-holdout ranges are within each named solvent. No population interval is inferred from three solvent identities. Ranges condition on fitted folds and omit refitting and unknown batch effects."
+    },
+    {
+      "type": "equation",
+      "id": "eq_bootstrap",
+      "latex": "\\overline{e}_g=\\frac{1}{S}\\sum_{s=1}^{S}\\frac{1}{n_g}\\sum_{i\\in g}(\\widehat h_{is}-h_i)^2,\\quad \\Delta^*=\\sqrt{\\langle\\overline{e}^A\\rangle_*}-\\sqrt{\\langle\\overline{e}^B\\rangle_*}",
+      "description": "Both procedures share resampled condition IDs. The root of seed-averaged MSE differs from the mean seed RMSE in main tables."
+    },
+    {
+      "type": "heading",
+      "text": "3.5. Sensitivity, synthetic-data exclusion and software"
+    },
+    {
+      "type": "paragraph",
+      "text": "Summary inclusion uses a common five-fold group partition over all 141 physically valid records in 40 conditions, including four conditions present only in summaries. With-summary and without-summary training arms are evaluated on identical primary test readings; each of the 126 readings appears once per arm. Internal selection remains within development and seed 42 is fixed. These different partitions preclude direct comparison against the primary grouped score."
+    },
+    {
+      "type": "paragraph",
+      "text": "Input sensitivity draws 100 paired total/uncoated residual vectors per test reading from within-condition deviations in training replicates. Same-solvent pools are used where available; solvent holdouts borrow other training-solvent pools and are flagged. Singletons do not provide residuals. Inputs are projected to numerical validity, targets remain unchanged, and source lineage is saved. This is a perturbation diagnostic, not measured instrument accuracy or new data. Concentration/property noise is not invented."
+    },
+    {
+      "type": "paragraph",
+      "text": "The legacy 3,000-row synthetic dataset lacks verified parent-condition lineage and is excluded from the measured-data fits and reported test populations. This decision does not establish that augmentation is ineffective. Synthetic-distribution scores remain historical development results. Conventional models use scikit-learn and neural models use PyTorch [@pedregosa2011; @paszke2019]. Dependency versions, predictions, memberships, checkpoint histories and analysis code accompany the draft."
+    },
+    {
+      "type": "heading",
+      "text": "4. Results"
+    },
+    {
+      "type": "heading",
+      "text": "4.1. Recipe-only accuracy within the cohort"
+    },
+    {
+      "type": "paragraph",
+      "text": "Table 2 reports grouped measured performance. The simple selector achieves mobile/derived-total condition RMSEs of 0.322/0.307 nm, compared with 0.766/0.754 nm for the clipped recipe NN. The NN has lower bonded RMSE (0.093 versus 0.108 nm). The fixed solvent-local linear mobile baseline reaches an even lower 0.229 nm in the single-seed archived baseline comparison (Table S4). It remains visible as a simpler benchmark; no stress/interval result from the selector is attributed to that separate linear model, and no post-test promotion is made. Figure 2 shows seed-42 parity/residuals and Figure S1 separates solvent-specific errors. These results support target-dependent choices within the cohort rather than a universally superior model."
+    },
+    {
+      "type": "table",
+      "id": "table_02"
+    },
+    {
+      "type": "figure",
+      "id": "figure_02"
+    },
+    {
+      "type": "paragraph",
+      "text": "Under the matched neural allocation, recipe NN mobile error is lower than matched RF (1.325 nm), but this does not erase the larger-development simple reference advantage. Selected curvature changes mobile RMSE from 0.849 to 0.845 nm, a mean reduction of only 0.0033 nm. Clipping improves the unbounded NN from 0.778 to 0.766 nm. Figure 3 separates interventions and training budgets; Table S4 retains individual analytical and conventional mobile baselines. Neither a small curvature gain nor admissible outputs identify a physical mechanism."
+    },
+    {
+      "type": "figure",
+      "id": "figure_03"
+    },
+    {
+      "type": "heading",
+      "text": "4.2. Conditional inference and retained neural failure"
+    },
+    {
+      "type": "paragraph",
+      "text": "Task B historical RF and bounded NN bonded RMSEs are 0.102 and 0.106 nm; the archived curvature NN is similar at 0.106 nm. These conditional errors rely on supplied total thickness. Under the newer condition-balanced policy, bounds-only/selected-curvature errors rise to 0.290/0.288 nm. The selected-minus-zero curvature change is approximately -0.00194 nm and does not repair the failure (Figure 4)."
+    },
+    {
+      "type": "paragraph",
+      "text": "Seed 73 in outer fold 3 selected epoch 1 and stopped after the patience budget; test RMSE was approximately 1.366 nm despite favorable internal loss. That run remains in all relevant means and seed displays. The balanced candidate was not promoted. Archived Stage 4 full-data experimental checkpoints have no independent deployment-fit score and are not used in OOF figures."
+    },
+    {
+      "type": "figure",
+      "id": "figure_04"
+    },
+    {
+      "type": "heading",
+      "text": "4.3. Transfer, physical validity and uncertainty"
+    },
+    {
+      "type": "paragraph",
+      "text": "Table 3 and Figure 5 show stress tests. Pooled descriptive solvent-holdout mobile RMSE is 12.129 nm for the simple recipe selector and 2.836 nm for the NN; each held solvent is shown separately to avoid treating three solvents as a sampled population. High-concentration mobile RMSE reaches 2.741 and 3.988 nm. Conditional RF bonded error is 0.272 nm under pooled solvent holdouts versus 1.032 nm for bounded NN. These findings weaken broad generalization claims based on grouped accuracy."
+    },
+    {
+      "type": "table",
+      "id": "table_03"
+    },
+    {
+      "type": "figure",
+      "id": "figure_05"
+    },
+    {
+      "type": "paragraph",
+      "text": "Lower error does not ensure physical validity. Under solvent holdouts the conditional RF predicts bonded thickness above supplied total for 4.8-7.1% of readings across seeds, with maximum excess 0.0917 nm. Derived mobile thickness is then negative. Table 4 reports final-output violations. Bounded B and clipped A outputs meet their algebraic constraints, but those constraints do not establish mechanistic validity or remove measurement error in the total input."
+    },
+    {
+      "type": "table",
+      "id": "table_04"
+    },
+    {
+      "type": "paragraph",
+      "text": "Grouped nominal 80% targetwise condition coverage ranges from 0.667 to 0.806 (Table 5). The simple recipe selector covers all readings in 72.2% of mobile conditions and 66.7% of total conditions; conditional RF reaches 66.7%. Recipe NN reaches 77.8% for mobile/total with wider intervals. These diagnostics do not establish nominal reliability. Small calibration populations, unequal reading structure and distribution shifts constrain interpretation. Table S2 reports paired descriptive ranges conditional on fitted procedures; those ranges do not quantify new batches, refitting or unseen solvent families."
+    },
+    {
+      "type": "table",
+      "id": "table_05"
+    },
+    {
+      "type": "heading",
+      "text": "4.4. Sensitivity to summaries and measured inputs"
+    },
+    {
+      "type": "paragraph",
+      "text": "On paired expanded-cohort partitions, adding summaries increases recipe-NN mobile error by 53.5% and total error by 56.7%; the simple selector improves mobile error by 18.6%. Conditional errors change by approximately 0.2% for bounded NN and 1.0% for RF (Table S3). These sensitivity results on common test records do not replace primary scores. The strong recipe response qualifies stability claims."
+    },
+    {
+      "type": "paragraph",
+      "text": "Recipe-only predictions are invariant to total/uncoated perturbations up to float32 rounding. Across conditional contexts, maximum perturbation shifts are 0.775 nm for bounded NN and 0.547 nm for RF. These maxima are not estimated measurement uncertainties, and borrowed residual pools may not represent an unseen solvent. Historical one-fold learning curves and constructed smoothness paths remain diagnostic supplements (Figures S2-S3), not independent validation."
+    },
+    {
+      "type": "heading",
+      "text": "5. Discussion and applicability"
+    },
+    {
+      "type": "paragraph",
+      "text": "Prediction claims depend on the input contract and validation population as much as algorithm choice. An analytical-shape procedure can outperform a NN within the observed mobile cohort yet fail badly in solvent transfer. A conditional forest can outperform a bounded NN numerically yet violate nonnegative mobile thickness. Accuracy, admissibility and generalization are distinct outcomes that must all appear in the comparison."
+    },
+    {
+      "type": "paragraph",
+      "text": "Bounds provide an admissible range and curvature regularizes flexible functions, but neither supplies missing rheology, evaporation history or adsorption measurements. Small curvature gains and the retained checkpoint failure do not show that a governing coating law was learned. Estimated fluid-property scenarios are hypotheses rather than observations. Prior lubricant/polymer literature motivates separating mechanisms [@merzlikine2005; @zhang2022], not assuming equivalence across chemistries."
+    },
+    {
+      "type": "paragraph",
+      "text": "Unknown batches and correlated readings may leave dependence after condition grouping. Only three solvents are represented; fixed descriptors cannot identify independent property effects. Mobile thickness inherits covariance from subtraction. Instrument uncertainty and operational bonded-layer definitions are incomplete. Finalists were retained after exploration and no external cohort is available. Some earlier run-manifest source hashes do not match any recovered version in local Git history. Archived numerical outputs remain preserved and independently checked, but exact retrospective source certification is unresolved; the package records this rather than rewriting manifests."
+    },
+    {
+      "type": "paragraph",
+      "text": "The defensible domain is retrospective condition-level prediction within the observed solvent/concentration cohort, with explicit measured-input requirements for B. Unsupported applications include reliable unseen-solvent prediction, unqualified extrapolation, inverse design outside the supported range and guaranteed 80% coverage. No new experimental data are assumed. Existing lab records may clarify metadata but cannot create an independent test set."
+    },
+    {
+      "type": "heading",
+      "text": "6. Conclusions"
+    },
+    {
+      "type": "paragraph",
+      "text": "Measured-data auditing and task-separated OOF evaluation yield useful within-cohort estimates while exposing limits hidden by aggregate accuracy. Simple recipe models are strong mobile/total references, and conditional RF a strong measured-total baseline; neither generalizes reliably across all shifts. Bounds preserve admissibility, whereas tested curvature penalties provide small average gains without establishing hydrodynamic validity. Undercoverage and summary sensitivity remain material findings. The package supports scientific review of both results and their boundaries without replacing missing experiments with synthetic confirmation."
+    },
+    {
+      "type": "heading",
+      "text": "Data, code and declarations"
+    },
+    {
+      "type": "paragraph",
+      "text": "Artifacts reside under publication_2026 in the accompanying repository: source-linked figures, machine-readable tables, model/split records, inference example, version records and reproduction guide. Data redistribution, archival DOI, author list/order, contributions, funding, conflicts of interest and venue require PI confirmation. Draft preparation is credited to Alexander Adams; this is not a finalized authorship declaration. No instrumentation, sample-preparation or funding details have been invented."
+    }
+  ]
+}

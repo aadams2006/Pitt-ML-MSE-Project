@@ -1,0 +1,29 @@
+{
+  "run": "publication_2026/runs/20261129T025524Z_A_stage07_smoke",
+  "original_checkpoint": "publication_2026/runs/20261128T153433Z_AB_stage04_neural/models/outer_A_fold1_seed42_bounded0_lambda0/checkpoint.pt",
+  "checkpoint_max_abs_difference_nm": 4.440892098500626e-16,
+  "refit_max_abs_difference_nm": 4.440892098500626e-16,
+  "rtol": 3e-06,
+  "atol_nm": 2e-06,
+  "selected_epoch": 1356,
+  "original_selected_epoch": 1356,
+  "elapsed_seconds": 23.071247500018217,
+  "scope": "One Task A fold/seed refit and reload, not certification of all historical runs",
+  "head": "ec527e23724ae18ceb37e4b25eceb045fb2473c4",
+  "source_hashes": {
+    "publication_2026/smoke_stage7.py": "4fb94a8ab3947a32344d8432075bb3b3ced40a905662864056e5663b27dcc57f",
+    "publication_2026/inference_example.py": "253014586c8d1a09776fca8f936f399ad6de58be4fdfb411fbdbb7aa6d8d4844",
+    "publication_2026/neural_stage4.py": "5e7569f5bc9f6ec758d81c33b221e0a30e7e165cd20f9a716bdf290ad15318e7",
+    "publication_2026/common.py": "d0e8c69156e00c970fc4efdcc32a9fd97fc62f7fcd7fbd5d4ce4faf835b12a30"
+  },
+  "artifacts": {
+    "checkpoint.pt": "1b5389cdae15febb32ef5099799e18aaae41d2e6e4ca41fb5d67085b0330a666",
+    "checkpoint_predictions.csv": "b0da7e8a24c1f56b2f32a48a49e6e45802c0472f5554363a6f308fb280482e35",
+    "fit_record.json": "3eb77656c211c89ccf1b8e6a905616fc70963ff157466db54049d918ad7fb07f",
+    "history.csv": "04a3dab1d35cc1c4148f4b7504d98cc9698720c200f09d271220c518e3b0decb",
+    "inference_inputs.csv": "8532350595d0c31e233b43343d7d8f4f0e1c55c2279d45f31c93aa0ebd70515e",
+    "membership.json": "9d0c572a34a65c43c89328d2ad10295f88b980c2742e861bac3a0cd10ed67c42",
+    "metrics.csv": "4743ee6cd6a9adeff0c0f598fa9259d05fd2cfd00e4d7204a2036fe2620c90b4",
+    "refit_predictions.csv": "b0da7e8a24c1f56b2f32a48a49e6e45802c0472f5554363a6f308fb280482e35"
+  }
+}

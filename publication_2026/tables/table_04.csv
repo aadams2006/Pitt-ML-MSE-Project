@@ -1,0 +1,17 @@
+Task,Test,Procedure,Violation fraction,Max excess (nm)
+A,Grouped,Recipe NN (clipped),0.0,0.0
+A,Grouped,Simple selector,0.0,0.0
+A,Solvent holdout,Recipe NN (clipped),0.0,0.0
+A,Solvent holdout,Simple selector,0.0,0.0
+A,High c,Recipe NN (clipped),0.0,0.0
+A,High c,Simple selector,0.0,0.0
+A,Low c,Recipe NN (clipped),0.0,0.0
+A,Low c,Simple selector,0.0,0.0
+B,Grouped,Conditional bounded NN,0.0,0.0
+B,Grouped,Conditional RF,0.0,0.0
+B,Solvent holdout,Conditional bounded NN,0.0,0.0
+B,Solvent holdout,Conditional RF,0.05555555555555553,0.091652658730158
+B,High c,Conditional bounded NN,0.0,0.0
+B,High c,Conditional RF,0.0,0.0
+B,Low c,Conditional bounded NN,0.0,0.0
+B,Low c,Conditional RF,0.0,0.0

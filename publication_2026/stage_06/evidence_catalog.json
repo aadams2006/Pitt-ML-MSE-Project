@@ -1,0 +1,145 @@
+{
+  "figures": [
+    {
+      "id": "figure_01",
+      "title": "Cohort and concentration coverage",
+      "caption": "Figure 1. (a) The 142 source records yield 126 primary readings after excluding 15 summary rows and one physically inconsistent record. Bars show successive categories, not independent sample sizes. (b) Primary readings (colored circles; overlapping replicates) and excluded summary rows (black crosses). Grouping uses solvent and numeric concentration. The retained cohort contains 36 conditions, not 126 independent coating batches.",
+      "pdf": "figures/figure_01.pdf",
+      "png": "figures/figure_01.png",
+      "plot_data": "figures/plot_data/figure_01.csv"
+    },
+    {
+      "id": "figure_02",
+      "title": "Recipe-only parity and residuals",
+      "caption": "Figure 2. Task A grouped OOF predictions, seed 42, for bonded, mobile and derived total thickness. Every primary reading is predicted once per procedure. Circles denote the simple selector and triangles the clipped NN; colors identify solvent. Panels show readings, whereas headline error weights conditions equally. These are not predictions from an all-data model or a seed ensemble.",
+      "pdf": "figures/figure_02.pdf",
+      "png": "figures/figure_02.png",
+      "plot_data": "figures/plot_data/figure_02.csv"
+    },
+    {
+      "id": "figure_03",
+      "title": "Task A model and physical-constraint comparisons",
+      "caption": "Figure 3. Task A grouped OOF condition RMSE. Dots are seeds 11, 42 and 73; black marks indicate their mean, not a confidence interval. Above the dotted separator all procedures use the same neural training subset and condition-balanced fits. The simple selector below the separator refits on the larger outer-development allocation after inner selection. It is a practical reference, not an allocation-matched ablation. Bounds, clipping and curvature are separate interventions; horizontal axes use linear scales.",
+      "pdf": "figures/figure_03.pdf",
+      "png": "figures/figure_03.png",
+      "plot_data": "figures/plot_data/figure_03.csv"
+    },
+    {
+      "id": "figure_04",
+      "title": "Task B bounds and curvature ablations",
+      "caption": "Figure 4. Task B grouped OOF bonded error (mobile error has identical magnitude because total is supplied). (a) Archived row-weighted models appear above the separator; the newer condition-balanced neural ablations appear below. Same outer partitions do not make the weighting policies interchangeable. Dots show seeds; the large seed-73 balanced-model failure is retained. (b) Paired selected-curvature minus bounds-only differences under the new policy. Small curvature gains do not overcome checkpoint instability. No hydrodynamic residual was active.",
+      "pdf": "figures/figure_04.pdf",
+      "png": "figures/figure_04.png",
+      "plot_data": "figures/plot_data/figure_04.csv"
+    },
+    {
+      "id": "figure_05",
+      "title": "Distribution shift and interval performance",
+      "caption": "Figure 5. Task A mobile and Task B bonded results. Point errors average condition RMSE over three seeds; intervals use separate seed-42 proper-training/calibration fits. EA means ethyl acetate. Solvent-holdout points each evaluate the named unseen solvent; edge tests hold out numeric concentration extremes. Coverage is the fraction of conditions with every reading covered by a targetwise interval. The dashed line is the nominal 80% level, not an achieved guarantee. Width is averaged across readings. Connecting lines guide the eye across categorical regimes and imply no continuity.",
+      "pdf": "figures/figure_05.pdf",
+      "png": "figures/figure_05.png",
+      "plot_data": "figures/plot_data/figure_05.csv"
+    },
+    {
+      "id": "figure_S1",
+      "title": "Task A solvent-specific grouped errors",
+      "caption": "Figure S1. Task A grouped OOF condition RMSE by solvent and target, mean of three seed scores. EA means ethyl acetate. These are within-cohort grouped errors, not leave-solvent-out results. No seed SD is interpreted as a confidence interval.",
+      "pdf": "figures/figure_S1.pdf",
+      "png": "figures/figure_S1.png",
+      "plot_data": "figures/plot_data/figure_S1.csv"
+    },
+    {
+      "id": "figure_S2",
+      "title": "One-fold learning-curve sensitivity",
+      "caption": "Figure S2. Re-rendering of the archived Task B learning-curve results, fold 1 only. Thin traces are optimization seeds; bold traces are seed means. Fractions refer to the original training allocation. This experiment does not estimate a universal sample-size requirement, learning asymptote or independent-batch learning curve.",
+      "pdf": "figures/figure_S2.pdf",
+      "png": "figures/figure_S2.png",
+      "plot_data": "figures/plot_data/figure_S2.csv"
+    },
+    {
+      "id": "figure_S3",
+      "title": "Constructed smoothness diagnostics",
+      "caption": "Figure S3. Task B fold-1, seed-42 concentration sweeps within the training-supported range. Supplied total and uncoated inputs follow the archived constructed path; these are neither new observations nor evidence for a physical concentration law. Fold 1 selected zero curvature, so the two curves overlap. Selection is based on internal validation, not these sweeps.",
+      "pdf": "figures/figure_S3.pdf",
+      "png": "figures/figure_S3.png",
+      "plot_data": "figures/plot_data/figure_S3.csv"
+    }
+  ],
+  "tables": [
+    {
+      "id": "table_01",
+      "title": "Table 1. Primary experimental cohort",
+      "caption": "All thicknesses are in nm. Conditions are solvent-by-concentration groups; batch independence is unknown. Minimum and maximum refer to retained primary readings.",
+      "csv": "tables/table_01.csv"
+    },
+    {
+      "id": "table_S1",
+      "title": "Table S1. Inputs and target availability",
+      "caption": "A and B answer different scientific questions; there is no valid cross-task leaderboard.",
+      "csv": "tables/table_S1.csv"
+    },
+    {
+      "id": "table_02",
+      "title": "Table 2. Grouped OOF measured performance",
+      "caption": "126 readings, 36 conditions, five outer folds. RMSE/MAE weight conditions equally; R2 weights readings. Means over seeds 11/42/73; SD is optimization variability, not a confidence interval. B mobile errors equal bonded errors algebraically.",
+      "csv": "tables/table_02.csv"
+    },
+    {
+      "id": "table_03",
+      "title": "Table 3. Stress-test performance",
+      "caption": "A mobile and B bonded condition RMSE, averaged over three seeds. Each solvent is held out in full; concentration-edge holdouts are pooled. N counts readings and G counts conditions. Complete target-specific errors remain in the machine-readable Stage 5 tables.",
+      "csv": "tables/table_03.csv"
+    },
+    {
+      "id": "table_04",
+      "title": "Table 4. Final-output physical violations",
+      "caption": "Violation threshold is 1e-6 nm. A requires nonnegative components; B requires 0 <= bonded <= supplied total. Fraction averages seeds; maximum is over seeds and readings. B excess produces negative derived mobile thickness. RF is not retroactively clipped.",
+      "csv": "tables/table_04.csv"
+    },
+    {
+      "id": "table_05",
+      "title": "Table 5. Grouped targetwise 80% interval diagnostics",
+      "caption": "Seed-42 calibration fits, 126 test readings/36 conditions pooled over five folds; 10-11 calibration groups per fold. Coverage requires every reading within each condition to be covered. Width averages readings. No joint multi-target guarantee.",
+      "csv": "tables/table_05.csv"
+    },
+    {
+      "id": "table_S2",
+      "title": "Table S2. Paired descriptive error ranges",
+      "caption": "A: NN minus simple selector. B: RF minus bounded NN. Seeds are collapsed within condition before 2,000 paired condition bootstrap draws. Negative favors the first model. Ranges are conditional on fitted folds, not population confidence intervals; no pooled three-solvent inference.",
+      "csv": "tables/table_S2.csv"
+    },
+    {
+      "id": "table_S3",
+      "title": "Table S3. Summary-inclusion sensitivity",
+      "caption": "Seed 42. Both training arms use the same expanded-cohort group partitions and identical 126 primary test readings. Four summary-only conditions expand the split universe to 40; 15 summaries are training additions only. Do not compare either arm directly against Table 2.",
+      "csv": "tables/table_S3.csv"
+    },
+    {
+      "id": "table_S4",
+      "title": "Table S4. Recipe-only mobile analytical and conventional baselines",
+      "caption": "Archived Stage 2 grouped OOF results, one seed per baseline as shown. Fitted baselines use outer development with equal condition weighting; fixed LLD is unfitted and unvalidated as a dry-film law. These are individual baselines, not post-test selected winners or three-seed NN ablations.",
+      "csv": "tables/table_S4.csv"
+    }
+  ],
+  "sources": {
+    "publication_2026/runs/20261127T154337Z_AB_stage02_regenerated/canonical_records.csv": "d5c26c1377b5fa921a32bdb6ebc1ad13954454c976a3e7caba09dfa0c259e486",
+    "publication_2026/runs/20261127T154337Z_AB_stage02_regenerated/measured_snapshot.csv": "a91c8e26df125d6f0d7a50f4c84838e3408a61b591cd1bab0dd4ef0db063c6a2",
+    "publication_2026/runs/20261128T205052Z_AB_stage05_robustness/point_predictions.csv": "3e42e9bcb90455aaff11527e44bea1e35385d051661915b959dc613434193b58",
+    "publication_2026/stage_05/robustness_metrics.csv": "318d8f79af1583e38e73d18615e98d31dc255b6cddedcef93d311d6b2d10ffb2",
+    "publication_2026/stage_05/interval_coverage_width.csv": "46cdb6b05be305a072a6d55a4a15c6e739918739901756ba9000c6e81fa0faec",
+    "publication_2026/runs/20261128T153433Z_AB_stage04_neural/metrics.csv": "b503e6427e74b1a7bc4d15e5f23516fb3f332b6611d3b529b6b9df8da8168dc7",
+    "publication_2026/runs/20261128T153433Z_AB_stage04_neural/predictions.csv": "7f96d7e7e22e3e8f89d83ca61ecb60a68784fbd92f04290e9b538235f4d2eeac",
+    "publication_2026/runs/20261127T154651Z_A_stage03_nested/predictions.csv": "15c01bd3ba025d583ff31ca7ef4166e7c8008a14678d9dafdaaa147e58054e7a",
+    "publication_2026/runs/20261127T154651Z_A_stage03_nested/metrics.csv": "aaef3cc0499f987675f234710bbe134a9cc5146857eb36e2a9ca78372cb3607e",
+    "publication_2026/stage_05/paired_error_ranges.csv": "7c397e2dfa7d964c4af6a5abef6cfbc209fff330c6fd3ea74841a2cef5ca8c36",
+    "publication_2026/stage_05/summary_inclusion_effect.csv": "dfaf9d8d3c9189d06b080b6c97493e5e9773a41c64a74f6a511580ed71bcdcd6",
+    "PINN/campaigns/20261111T134229Z_measured_followup/learning_curve_metrics.csv": "5f4088f894beb5f070b75398f1f773a7a2f2eba69e6f6f4145454442522e1cea",
+    "publication_2026/runs/20261128T153433Z_AB_stage04_neural/supported_sweeps.csv": "ef4caa8ce767c8f7a2ec6ae82c50a96766513444f4ebb7333c1cc1f75506f27b",
+    "publication_2026/stage_04/physics_ablation_table.csv": "5de2bd69234f47c75a1b0d4a5a3ca0356e738f8a921db0a805731ef843f3627b",
+    "publication_2026/runs/20261127T154337Z_AB_stage02_regenerated/baseline_metrics.csv": "9bf53f1f84fe96455864765e60a077f126bf3f56be0a316be21610467e972591"
+  },
+  "generator": {
+    "path": "publication_2026/stage6.py",
+    "sha256": "e42f628adb2e6a83a1d65dc4381d06c28340d96e440fd3e39cc0514ebba777e2"
+  }
+}

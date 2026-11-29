@@ -1,0 +1,19 @@
+# Claim-to-evidence ledger
+
+No manuscript number comes from synthetic test scores. Every result refers to the saved measured-data evaluation, not a new full-data fit.
+
+| ID | Claim | Type | Display | Numerical/source evidence | Qualification |
+| --- | --- | --- | --- | --- | --- |
+| C1 | Measured cohort: 126 readings/36 conditions from 142 source records | Result | [tables/table_01.csv](tables/table_01.csv) | [runs/20261127T154337Z_AB_stage02_regenerated/canonical_records.csv](runs/20261127T154337Z_AB_stage02_regenerated/canonical_records.csv) | Groups are conditions, not verified independent batches. |
+| C2 | A selector mobile/total grouped RMSE 0.322/0.307 nm; NN 0.766/0.754 | Result | [tables/table_02.csv](tables/table_02.csv) | [stage_05/robustness_metrics.csv](stage_05/robustness_metrics.csv) | Mean seed condition RMSE; different final training allocations; retrospective finalists. |
+| C3 | B RF/bounded NN grouped bonded RMSE 0.102/0.106 nm | Result | [tables/table_02.csv](tables/table_02.csv) | [stage_05/robustness_metrics.csv](stage_05/robustness_metrics.csv) | Conditional on measured total; not comparable to recipe-only A. |
+| C4 | Curvature changes are small and B seed-73 failure is retained | Result | [figures/figure_04.pdf](figures/figure_04.pdf) | [stage_04/physics_ablation_table.csv](stage_04/physics_ablation_table.csv) | Matched new policy only; not proof of physics or improved generalization. |
+| C5 | Unseen-solvent and concentration-edge errors increase substantially | Result | [tables/table_03.csv](tables/table_03.csv) | [stage_05/robustness_metrics.csv](stage_05/robustness_metrics.csv) | Named solvents only, no three-solvent population confidence interval. |
+| C6 | B RF LOSO physical violation 4.8-7.1%, max 0.0917 nm | Result | [tables/table_04.csv](tables/table_04.csv) | [stage_05/robustness_metrics.csv](stage_05/robustness_metrics.csv) | Fraction across readings; range across seeds; raw fitted RF retained. |
+| C7 | Some nominal 80% intervals reach only 66.7% condition coverage | Result | [tables/table_05.csv](tables/table_05.csv) | [stage_05/interval_coverage_width.csv](stage_05/interval_coverage_width.csv) | Targetwise group coverage; no calibration guarantee under shift. |
+| C8 | Summaries worsen A NN mobile error about 53.5% | Sensitivity | [tables/table_S3.csv](tables/table_S3.csv) | [stage_05/summary_inclusion_effect.csv](stage_05/summary_inclusion_effect.csv) | Paired expanded-cohort partitions; not primary split comparison. |
+| C9 | Physical estimates justify no active hydrodynamic loss | Assumption boundary | [stage_05/applicability.md](stage_05/applicability.md) | [stage_05/protocol.json](stage_05/protocol.json) | Property estimates and standard protocol are not row-linked measurements. |
+| C10 | Legacy synthetic rows excluded from measured evidence | Provenance decision | [stage_05/synthetic_use_decision.md](stage_05/synthetic_use_decision.md) | [stage_05/synthetic_audit.json](stage_05/synthetic_audit.json) | Not a finding that augmentation is ineffective. |
+| C11 | Learning curves and smoothness paths are limited diagnostics | Diagnostic | [figures/figure_S2.pdf](figures/figure_S2.pdf) | [figures/plot_data/figure_S2.csv](figures/plot_data/figure_S2.csv) | One historical fold only; constructed paths do not validate a physical law. |
+| C12 | Historical source certification remains unresolved | Limitation | [stage_07/provenance_reconciliation.json](stage_07/provenance_reconciliation.json) | [stage_05/inherited_provenance_mismatches.json](stage_05/inherited_provenance_mismatches.json) | Do not edit historical hashes to make tests green. |
+| C13 | Fixed local linear mobile baseline: 0.229 nm grouped condition RMSE | Baseline result | [Table S4](tables/table_S4.csv) | [Stage 2 metrics](runs/20261127T154337Z_AB_stage02_regenerated/baseline_metrics.csv) | Single archived seed; not the Stage 5 calibrated selector and not promoted after test inspection. |

@@ -1,0 +1,111 @@
+{
+  "renderer": "Matplotlib PdfPages; review PDF, not TeX compilation",
+  "reason": "No TeX engine found on PATH; optional PDF library installation blocked by environment. No security settings changed.",
+  "documents": [
+    {
+      "document": "paper_draft",
+      "pages": 17,
+      "layout": [
+        {
+          "type": "table",
+          "id": "table_01",
+          "page": 3
+        },
+        {
+          "type": "figure",
+          "id": "figure_01",
+          "page": 3
+        },
+        {
+          "type": "table",
+          "id": "table_02",
+          "page": 8
+        },
+        {
+          "type": "figure",
+          "id": "figure_02",
+          "page": 9
+        },
+        {
+          "type": "figure",
+          "id": "figure_03",
+          "page": 10
+        },
+        {
+          "type": "figure",
+          "id": "figure_04",
+          "page": 11
+        },
+        {
+          "type": "table",
+          "id": "table_03",
+          "page": 12
+        },
+        {
+          "type": "figure",
+          "id": "figure_05",
+          "page": 13
+        },
+        {
+          "type": "table",
+          "id": "table_04",
+          "page": 14
+        },
+        {
+          "type": "table",
+          "id": "table_05",
+          "page": 15
+        }
+      ],
+      "equations": 9
+    },
+    {
+      "document": "supplement",
+      "pages": 6,
+      "layout": [
+        {
+          "type": "table",
+          "id": "table_S1",
+          "page": 1
+        },
+        {
+          "type": "figure",
+          "id": "figure_S1",
+          "page": 2
+        },
+        {
+          "type": "table",
+          "id": "table_S2",
+          "page": 2
+        },
+        {
+          "type": "table",
+          "id": "table_S3",
+          "page": 3
+        },
+        {
+          "type": "table",
+          "id": "table_S4",
+          "page": 3
+        },
+        {
+          "type": "figure",
+          "id": "figure_S2",
+          "page": 4
+        },
+        {
+          "type": "figure",
+          "id": "figure_S3",
+          "page": 4
+        }
+      ],
+      "equations": 0
+    }
+  ],
+  "sources": {
+    "publication_2026/manuscript/paper_source.json": "a033678423599fd12f9e5cb3df1e2e0541c16a4f07c4b0e88e85a246b4906652",
+    "publication_2026/manuscript/supplement_source.json": "b73ee2ea5fbf8a07b1e3bd393ac1fd9e88d52773145b9b4bc1faf04280abc986",
+    "publication_2026/manuscript/references.json": "177d0012e7a2989daa501e256141fe919fc331717ebda05e9bfb300f502beb69",
+    "publication_2026/render_manuscript.py": "0bf20e18d4aac6e2041a7a7ed3f6b82693599a10b9f971b2ceae961082629579"
+  }
+}

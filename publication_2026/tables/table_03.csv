@@ -1,0 +1,21 @@
+Task,Test,Procedure,N,G,RMSE (nm)
+A,EA held out,Simple selector,33,9,0.857728685612711
+A,EA held out,Recipe NN (clipped),33,9,0.9781459851625529
+B,EA held out,Conditional RF,33,9,0.2966487500714082
+B,EA held out,Conditional bounded NN,33,9,0.3964090766080932
+A,Hexane held out,Simple selector,58,16,4.144188209238664
+A,Hexane held out,Recipe NN (clipped),58,16,3.67242276078585
+B,Hexane held out,Conditional RF,58,16,0.32598739492427176
+B,Hexane held out,Conditional bounded NN,58,16,1.4941097653735502
+A,Toluene held out,Simple selector,35,11,21.351644416676226
+A,Toluene held out,Recipe NN (clipped),35,11,2.2552693680206515
+B,Toluene held out,Conditional RF,35,11,0.12270024110762985
+B,Toluene held out,Conditional bounded NN,35,11,0.25526219520789617
+A,Low c,Simple selector,39,9,0.1417910853864008
+A,Low c,Recipe NN (clipped),39,9,0.301064637705621
+B,Low c,Conditional RF,39,9,0.10484664386314363
+B,Low c,Conditional bounded NN,39,9,0.14758562437906875
+A,High c,Simple selector,27,9,2.7408125209373018
+A,High c,Recipe NN (clipped),27,9,3.9882908744856507
+B,High c,Conditional RF,27,9,0.18135324512474002
+B,High c,Conditional bounded NN,27,9,0.4240406872997193

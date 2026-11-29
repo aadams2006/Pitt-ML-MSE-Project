@@ -1,0 +1,37 @@
+{
+  "status": "source_and_html_checks_passed_pdf_build_blocked",
+  "checks": [
+    "historical source checksums",
+    "restored numerical tables",
+    "all 18 references cited",
+    "10 figures and 12 tables",
+    "sequential main labels",
+    "nine equations",
+    "complete offline HTML with embedded figures",
+    "relative figure assets",
+    "preservation of 2525 incoming tracked files except STATUS"
+  ],
+  "html": {
+    "paper_draft": {
+      "sha256": "e423c7a907ca4159cedafbe9bd3d4be22ad2c0140b95305966fd68068533b2ad",
+      "offline_assets": true,
+      "complete_document": true
+    },
+    "supplement": {
+      "sha256": "17a2074abdcd7c9aa51fdf7d63e9f3284df98472274f44dda9ac8b852bb42976",
+      "offline_assets": true,
+      "complete_document": true
+    }
+  },
+  "latex_compiled": false,
+  "complete_pdf_available": false,
+  "model_training_rerun": false,
+  "inherited_provenance_failures": 4,
+  "source_files_checked": 41,
+  "generator_sha256": {
+    "revise_manuscript.py": "907e855209d4793ea773a2ac36f70545cfd24a2d68a38451c5524ad131e3e932",
+    "render_revised_manuscript.py": "d9d0fab15b32ede73ae510ed5fde547f01567e43cdfd092d1f0c253d01581e42",
+    "render_revision_html.py": "2a9350007c2d463dbdc420d399d62130d8b063efe4b2e71b9ac5e9b6e1097953",
+    "validate_revision.py": "0b8d29c8c1225916c2b7d071c6181cac9f6743f8f968afc533a0699c5704ee16"
+  }
+}

@@ -1,0 +1,211 @@
+[
+  {
+    "stage": "02",
+    "path": "publication_2026/common.py",
+    "expected": "8688bf02c312b03129334c9300bcadaa1b62dff497f607afb3e204972ab50fac",
+    "current": "d0e8c69156e00c970fc4efdcc32a9fd97fc62f7fcd7fbd5d4ce4faf835b12a30",
+    "normalization_matches": [],
+    "historical_commit_matches": []
+  },
+  {
+    "stage": "02",
+    "path": "near_term/run_analysis.py",
+    "expected": "d82e45803c1f86e0fe991f70e94e1472cbc2ff9e22281a2f235aef46fc82803b",
+    "current": "d82e45803c1f86e0fe991f70e94e1472cbc2ff9e22281a2f235aef46fc82803b",
+    "normalization_matches": [
+      "raw",
+      "CRLF"
+    ],
+    "historical_commit_matches": []
+  },
+  {
+    "stage": "02",
+    "path": "near_term/solvent_analysis.py",
+    "expected": "95314a22dc84434a515cf424b4c38bf47f91aa348b7a471f4f676d10a0a595f2",
+    "current": "95314a22dc84434a515cf424b4c38bf47f91aa348b7a471f4f676d10a0a595f2",
+    "normalization_matches": [
+      "raw",
+      "CRLF"
+    ],
+    "historical_commit_matches": []
+  },
+  {
+    "stage": "02",
+    "path": "publication_2026/recover_stage12.py",
+    "expected": "6382757123572070365c935f6a1b9d2953b77f3a40b439ed2c243498ae3f205f",
+    "current": "dfe0366d85010013f72612284fe7d5df446ed10b01efca888bac41b50278bc46",
+    "normalization_matches": [],
+    "historical_commit_matches": []
+  },
+  {
+    "stage": "03",
+    "path": "publication_2026/common.py",
+    "expected": "8688bf02c312b03129334c9300bcadaa1b62dff497f607afb3e204972ab50fac",
+    "current": "d0e8c69156e00c970fc4efdcc32a9fd97fc62f7fcd7fbd5d4ce4faf835b12a30",
+    "normalization_matches": [],
+    "historical_commit_matches": []
+  },
+  {
+    "stage": "03",
+    "path": "near_term/run_analysis.py",
+    "expected": "d82e45803c1f86e0fe991f70e94e1472cbc2ff9e22281a2f235aef46fc82803b",
+    "current": "d82e45803c1f86e0fe991f70e94e1472cbc2ff9e22281a2f235aef46fc82803b",
+    "normalization_matches": [
+      "raw",
+      "CRLF"
+    ],
+    "historical_commit_matches": []
+  },
+  {
+    "stage": "03",
+    "path": "near_term/solvent_analysis.py",
+    "expected": "95314a22dc84434a515cf424b4c38bf47f91aa348b7a471f4f676d10a0a595f2",
+    "current": "95314a22dc84434a515cf424b4c38bf47f91aa348b7a471f4f676d10a0a595f2",
+    "normalization_matches": [
+      "raw",
+      "CRLF"
+    ],
+    "historical_commit_matches": []
+  },
+  {
+    "stage": "03",
+    "path": "publication_2026/recover_stage12.py",
+    "expected": "6382757123572070365c935f6a1b9d2953b77f3a40b439ed2c243498ae3f205f",
+    "current": "dfe0366d85010013f72612284fe7d5df446ed10b01efca888bac41b50278bc46",
+    "normalization_matches": [],
+    "historical_commit_matches": []
+  },
+  {
+    "stage": "03",
+    "path": "publication_2026/stage3.py",
+    "expected": "787e221f249d9478ab620b5beee8e2c19ac06a9a9eb027d08f8e99b654417f76",
+    "current": "b59a8ea51f5319fa12b1b10348b64161c0d9a38d6aedc696dc28e3f6f2ab90d2",
+    "normalization_matches": [],
+    "historical_commit_matches": []
+  },
+  {
+    "stage": "04",
+    "path": "publication_2026/stage4.py",
+    "expected": "d7611cea19981c1952c5e2ef0e47b2335c9ce82c0d09b1483a85eeb5fc12ab16",
+    "current": "b4f1eae5300fc31ffbecffafd06b5be0407cf98ad7e159700503104238aba48a",
+    "normalization_matches": [],
+    "historical_commit_matches": []
+  },
+  {
+    "stage": "04",
+    "path": "publication_2026/neural_stage4.py",
+    "expected": "360bf7c02a693793c31846b98a887b6487fea09126d148c577ff9dd369584796",
+    "current": "5e7569f5bc9f6ec758d81c33b221e0a30e7e165cd20f9a716bdf290ad15318e7",
+    "normalization_matches": [],
+    "historical_commit_matches": []
+  },
+  {
+    "stage": "04",
+    "path": "publication_2026/common.py",
+    "expected": "8688bf02c312b03129334c9300bcadaa1b62dff497f607afb3e204972ab50fac",
+    "current": "d0e8c69156e00c970fc4efdcc32a9fd97fc62f7fcd7fbd5d4ce4faf835b12a30",
+    "normalization_matches": [],
+    "historical_commit_matches": []
+  },
+  {
+    "stage": "04",
+    "path": "PINN/core.py",
+    "expected": "b6a2eb41c8955b480cd95f5fa0ceb048ded49b1251cce66f18cd2d5574705f59",
+    "current": "b6a2eb41c8955b480cd95f5fa0ceb048ded49b1251cce66f18cd2d5574705f59",
+    "normalization_matches": [
+      "raw",
+      "LF",
+      "trim_line_endings"
+    ],
+    "historical_commit_matches": []
+  },
+  {
+    "stage": "04",
+    "path": "PINN/physics.py",
+    "expected": "6618a0eeeba29ad03f3439242b8375518359fa51c4b4fa795d7230f57cb91ae1",
+    "current": "6618a0eeeba29ad03f3439242b8375518359fa51c4b4fa795d7230f57cb91ae1",
+    "normalization_matches": [
+      "raw",
+      "LF",
+      "trim_line_endings"
+    ],
+    "historical_commit_matches": []
+  },
+  {
+    "stage": "05",
+    "path": "publication_2026/stage5.py",
+    "expected": "6372def096c150b41c1f7173a2e6285e837a178868d343f016160eb35da5dbad",
+    "current": "6372def096c150b41c1f7173a2e6285e837a178868d343f016160eb35da5dbad",
+    "normalization_matches": [
+      "raw"
+    ],
+    "historical_commit_matches": []
+  },
+  {
+    "stage": "05",
+    "path": "publication_2026/robustness_stage5.py",
+    "expected": "b714d4659bb08028d28953ad9a19e7dd088bc3201ca814d7d9c93b499ce8cf6d",
+    "current": "b714d4659bb08028d28953ad9a19e7dd088bc3201ca814d7d9c93b499ce8cf6d",
+    "normalization_matches": [
+      "raw"
+    ],
+    "historical_commit_matches": []
+  },
+  {
+    "stage": "05",
+    "path": "publication_2026/common.py",
+    "expected": "d0e8c69156e00c970fc4efdcc32a9fd97fc62f7fcd7fbd5d4ce4faf835b12a30",
+    "current": "d0e8c69156e00c970fc4efdcc32a9fd97fc62f7fcd7fbd5d4ce4faf835b12a30",
+    "normalization_matches": [
+      "raw",
+      "CRLF"
+    ],
+    "historical_commit_matches": []
+  },
+  {
+    "stage": "05",
+    "path": "publication_2026/neural_stage4.py",
+    "expected": "5e7569f5bc9f6ec758d81c33b221e0a30e7e165cd20f9a716bdf290ad15318e7",
+    "current": "5e7569f5bc9f6ec758d81c33b221e0a30e7e165cd20f9a716bdf290ad15318e7",
+    "normalization_matches": [
+      "raw",
+      "CRLF"
+    ],
+    "historical_commit_matches": []
+  },
+  {
+    "stage": "05",
+    "path": "PINN/core.py",
+    "expected": "b6a2eb41c8955b480cd95f5fa0ceb048ded49b1251cce66f18cd2d5574705f59",
+    "current": "b6a2eb41c8955b480cd95f5fa0ceb048ded49b1251cce66f18cd2d5574705f59",
+    "normalization_matches": [
+      "raw",
+      "LF",
+      "trim_line_endings"
+    ],
+    "historical_commit_matches": []
+  },
+  {
+    "stage": "05",
+    "path": "PINN/physics.py",
+    "expected": "6618a0eeeba29ad03f3439242b8375518359fa51c4b4fa795d7230f57cb91ae1",
+    "current": "6618a0eeeba29ad03f3439242b8375518359fa51c4b4fa795d7230f57cb91ae1",
+    "normalization_matches": [
+      "raw",
+      "LF",
+      "trim_line_endings"
+    ],
+    "historical_commit_matches": []
+  },
+  {
+    "stage": "05",
+    "path": "near_term/solvent_analysis.py",
+    "expected": "95314a22dc84434a515cf424b4c38bf47f91aa348b7a471f4f676d10a0a595f2",
+    "current": "95314a22dc84434a515cf424b4c38bf47f91aa348b7a471f4f676d10a0a595f2",
+    "normalization_matches": [
+      "raw",
+      "CRLF"
+    ],
+    "historical_commit_matches": []
+  }
+]

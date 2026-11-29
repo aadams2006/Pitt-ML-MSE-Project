@@ -1,0 +1,17 @@
+# Figure captions
+
+Figure 1. (a) The 142 source records yield 126 primary readings after excluding 15 summary rows and one physically inconsistent record. Bars show successive categories, not independent sample sizes. (b) Primary readings (colored circles; overlapping replicates) and excluded summary rows (black crosses). Grouping uses solvent and numeric concentration. The retained cohort contains 36 conditions, not 126 independent coating batches.
+
+Figure 2. Task A grouped OOF predictions, seed 42, for bonded, mobile and derived total thickness. Every primary reading is predicted once per procedure. Circles denote the simple selector and triangles the clipped NN; colors identify solvent. Panels show readings, whereas headline error weights conditions equally. These are not predictions from an all-data model or a seed ensemble.
+
+Figure 3. Task A grouped OOF condition RMSE. Dots are seeds 11, 42 and 73; black marks indicate their mean, not a confidence interval. Above the dotted separator all procedures use the same neural training subset and condition-balanced fits. The simple selector below the separator refits on the larger outer-development allocation after inner selection. It is a practical reference, not an allocation-matched ablation. Bounds, clipping and curvature are separate interventions; horizontal axes use linear scales.
+
+Figure 4. Task B grouped OOF bonded error (mobile error has identical magnitude because total is supplied). (a) Archived row-weighted models appear above the separator; the newer condition-balanced neural ablations appear below. Same outer partitions do not make the weighting policies interchangeable. Dots show seeds; the large seed-73 balanced-model failure is retained. (b) Paired selected-curvature minus bounds-only differences under the new policy. Small curvature gains do not overcome checkpoint instability. No hydrodynamic residual was active.
+
+Figure 5. Task A mobile and Task B bonded results. Point errors average condition RMSE over three seeds; intervals use separate seed-42 proper-training/calibration fits. EA means ethyl acetate. Solvent-holdout points each evaluate the named unseen solvent; edge tests hold out numeric concentration extremes. Coverage is the fraction of conditions with every reading covered by a targetwise interval. The dashed line is the nominal 80% level, not an achieved guarantee. Width is averaged across readings. Connecting lines guide the eye across categorical regimes and imply no continuity.
+
+Figure S1. Task A grouped OOF condition RMSE by solvent and target, mean of three seed scores. EA means ethyl acetate. These are within-cohort grouped errors, not leave-solvent-out results. No seed SD is interpreted as a confidence interval.
+
+Figure S2. Re-rendering of the archived Task B learning-curve results, fold 1 only. Thin traces are optimization seeds; bold traces are seed means. Fractions refer to the original training allocation. This experiment does not estimate a universal sample-size requirement, learning asymptote or independent-batch learning curve.
+
+Figure S3. Task B fold-1, seed-42 concentration sweeps within the training-supported range. Supplied total and uncoated inputs follow the archived constructed path; these are neither new observations nor evidence for a physical concentration law. Fold 1 selected zero curvature, so the two curves overlap. Selection is based on internal validation, not these sweeps.

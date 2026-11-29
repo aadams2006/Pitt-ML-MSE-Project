@@ -1,0 +1,5 @@
+{
+  "status": "Incomplete attempt; not evidence",
+  "reason": "Initial process blocked by automatic approval review for unexpected host telemetry. Preserved for audit; use stage_07/smoke_result.json for successful revised execution.",
+  "exclude_from_manuscript_metrics": true
+}
