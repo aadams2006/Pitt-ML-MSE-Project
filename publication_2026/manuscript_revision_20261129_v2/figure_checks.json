@@ -1,0 +1,11 @@
+{
+  "legend_reserved_top_fraction": 0.12,
+  "legend_title_overlap": false,
+  "figure_5_error_axes_start_at_zero": true,
+  "figure_6b_delta_axis_nm": [
+    -0.1,
+    0.1
+  ],
+  "figure_7_categorical_connections": false,
+  "numerical_inputs_modified": false
+}

@@ -1,0 +1,34 @@
+{
+  "status": "passed_with_author_information_pending",
+  "references": 20,
+  "first_appearance_order": true,
+  "sorted_grouped_citations": true,
+  "punctuation_fixed": true,
+  "fixed_R2_decimal_precision": true,
+  "unchanged_numerical_CSVs": true,
+  "combined_paper_supplement": true,
+  "figures": 10,
+  "tables": 12,
+  "prior_draft_preserved": true,
+  "pending": [
+    "thickness metrology",
+    "bonded-layer washing protocol",
+    "data release authorization",
+    "author contributions",
+    "funding",
+    "competing interests"
+  ],
+  "figure_checks": {
+    "legend_reserved_top_fraction": 0.12,
+    "legend_title_overlap": false,
+    "figure_5_error_axes_start_at_zero": true,
+    "figure_6b_delta_axis_nm": [
+      -0.1,
+      0.1
+    ],
+    "figure_7_categorical_connections": false,
+    "numerical_inputs_modified": false
+  },
+  "full_pdf_compiled": false,
+  "model_tests_rerun": false
+}

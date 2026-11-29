@@ -1,0 +1,39 @@
+{
+  "affiliation": "Department of Mechanical Engineering and Materials Science, University of Pittsburgh",
+  "references_in_first_appearance_order": [
+    "landau1942",
+    "derjaguin1993",
+    "wilson1982",
+    "zhang2022",
+    "merzlikine2005",
+    "faustini2014",
+    "cawley2010",
+    "roberts2017",
+    "xu2019",
+    "breiman2001",
+    "friedman2001",
+    "snoek2012",
+    "kingma2015",
+    "bishop1995",
+    "raissi2017",
+    "lei2017",
+    "barber2023",
+    "efron1979",
+    "pedregosa2011",
+    "paszke2019"
+  ],
+  "reference_count": 20,
+  "pending_author_information": [
+    "thickness metrology",
+    "bonded-layer washing protocol",
+    "data release authorization",
+    "author contributions",
+    "funding",
+    "competing interests"
+  ],
+  "source_documents": {
+    "publication_2026\\manuscript_revision_20261129\\paper_source.json": "7def3418f0d87fc75c5e59f2435763e05d2b84f26f0abdd10f8f566f3efd1433",
+    "publication_2026\\manuscript_revision_20261129\\supplement_source.json": "47b2011f39eba8536d19a80cdc6d344b335b06c0b63c6e9ca5dc7e7deea12b59",
+    "publication_2026\\manuscript_revision_20261129\\references.json": "a52d2ab9e04b7ca631992abf1edfa995c412407e4b17eee3b0fee47d7bde25be"
+  }
+}

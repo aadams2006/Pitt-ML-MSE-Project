@@ -1,5 +1,7 @@
 # Publication preparation status
 
+Current feedback revision: [paper with supplement](manuscript_revision_20261129_v2/paper_with_supplement.html), [combined source package](manuscript_revision_20261129_v2/paper_and_supplement.zip), and [change record](manuscript_revision_20261129_v2/CHANGES.md). References, affiliation, figure scales/legend and table precision are corrected. The reported Vertrel wash is marked provisional; funding, contributions, competing interests and data-release statements retain the requested PI-review placeholders. Prior drafts and numerical results are preserved.
+
 Latest manuscript revision (November 29): [expanded paper in conventional layout](manuscript_revision_20261129/paper_draft.html), [review package](manuscript_revision_20261129/review_package.zip), and [revision notes](manuscript_revision_20261129/REVISION_NOTES.md). This revision restores earlier synthetic-data, ensemble, Bayesian-optimization and analytical work; it preserves the first draft below. Complete offline HTML and editable LaTeX are available. Revised PDF generation remains blocked by automatic approval review of unsolicited telemetry; no complete revised PDF is claimed.
 
 Updated November 29, 2026. **Stages 1-7 analyses and PI-review draft are complete locally.** Stage 5 is committed at 4cbe101; incoming main is ec527e2. Stages 6-7 await a Git-writable session to commit. Submission readiness remains subject to scientific review and the limitations below.
